@@ -29575,5 +29575,370 @@
   "translated": false,
   "prompt_en": "I want to sell my [item, e.g. iPad with a cracked screen] and I am attaching [number] photos plus these details: [condition, accessories, shipping location and method]. Research similar sold and active listings on [marketplace, e.g. eBay], then draft a complete listing with a title, honest description, suggested starting price or bid, and shipping settings. Show me the finished draft and pause before you publish anything.",
   "source": "Reddit"
+ },
+ {
+  "slug": "run-a-task-system-with-daily-to-dos-and-reminders",
+  "title_zh": "Run a task system with daily to-dos and reminders",
+  "summary_zh": "An author built a Cowork task system driven by CLAUDE.md that moves tasks between folders, generates a prioritised daily to-do list, and sends reminders and check-ins, saving about an hour a week.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Claude Cowork"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-a-task-system-with-daily-to-dos-and-reminders",
+  "translated": false,
+  "prompt_en": "Set up a simple task system in my folder [path to a folder for tasks]. Create subfolders for [e.g. Inbox, Today, Waiting, Done], write a CLAUDE.md that explains the rules for moving tasks between them, and each morning generate a prioritised to-do list from what's in the folders. Finished when the folders and CLAUDE.md exist and you've shown me a first daily to-do list; before moving or deleting any existing files, show me the plan and wait for my approval.",
+  "source": "savvysloth.substack.com"
+ },
+ {
+  "slug": "have-an-agent-open-lichess-and-start-a-game",
+  "title_zh": "Have an agent open Lichess and start a game",
+  "summary_zh": "A user told Operator to go to Lichess and play a game; it opened the site, started a blitz game and made the first move.",
+  "prompt_zh": "",
+  "category_zh": "游戏",
+  "agents": [
+   "Operator"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/have-an-agent-open-lichess-and-start-a-game",
+  "translated": false,
+  "prompt_en": "Go to [a game site, e.g. lichess.org], start a [game type, e.g. 10-minute blitz] game against [a random opponent or the computer], and make the opening move. Stop after the first move and tell me what you played and what the board looks like. Do not create an account, enter payment details, or accept any prompts to sign up without showing me first.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "get-a-morning-phone-call-briefing-and-email-follow-up-remind",
+  "title_zh": "Get a morning phone call briefing and email follow-up reminders",
+  "summary_zh": "An OpenClaw agent checks weather, calendar and news at 8am and calls the user with a summary, and watches email for specific replies or confirmations to remind them about.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/get-a-morning-phone-call-briefing-and-email-follow-up-remind",
+  "translated": false,
+  "prompt_en": "Every day at [time, e.g. 8am], check the weather for [my city], my calendar, and top news on [topics], then call me at [phone number] and read a short summary. Also watch my email for [specific replies or confirmations I'm waiting on] and remind me when they arrive or if they haven't by [deadline]. Before sending any message or making any purchase on my behalf, show me what you plan to do and wait for my okay.",
+  "source": "Reddit",
+  "date": "Mar 2, 2026"
+ },
+ {
+  "slug": "triage-email-into-an-urgency-ranked-morning-summary",
+  "title_zh": "Triage email into an urgency-ranked morning summary",
+  "summary_zh": "An OpenClaw agent via Telegram sends a morning summary organized by urgency and flags same-day responses; the user notes it still makes mistakes and needs spot-checking.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": 2,
+  "url": "https://agentusecases.ai/use-case/triage-email-into-an-urgency-ranked-morning-summary",
+  "translated": false,
+  "prompt_en": "Each morning at [time], go through my inbox on [email account] and send me a summary on [Telegram or other chat app] sorted by urgency, with anything needing a reply today flagged at the top. Include the sender and a one-line reason for each ranking so I can spot-check your judgment. Do not reply to, archive, or delete any email; only report to me.",
+  "source": "Reddit",
+  "date": "Apr 1, 2026"
+ },
+ {
+  "slug": "test-a-browser-agent-on-business-tasks",
+  "title_zh": "Test a browser agent on business tasks",
+  "summary_zh": "A team tried Claude's browser agent on business scenarios; content creation finished in under 3 minutes, while spreadsheet structuring failed and cross-app work was mixed.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Claude in Chrome",
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/test-a-browser-agent-on-business-tasks",
+  "translated": false,
+  "prompt_en": "I want to test how well you handle a real business task in my browser. The task: [describe a business task, e.g. draft a product announcement in Google Docs, or restructure the data in a spreadsheet at URL]. Work through it step by step, tell me when something doesn't work instead of guessing, and finish by summarizing what you completed, what failed, and how long it took. Pause and show me before sending, submitting, or deleting anything.",
+  "source": "growwstacks.com"
+ },
+ {
+  "slug": "let-claude-code-browse-in-your-signed-in-chrome",
+  "title_zh": "Let Claude Code browse in your signed-in Chrome",
+  "summary_zh": "The poster built an open-source macOS tool so Claude Code can operate their signed-in Chrome directly without taking over their keyboard.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/let-claude-code-browse-in-your-signed-in-chrome",
+  "translated": false,
+  "prompt_en": "Help me set up a way for you to operate my already signed-in Chrome on [macOS] without taking over my keyboard and mouse. Look for an open-source tool or approach that does this, explain how it works and what access it needs, and install it only after I approve. You're done when you can open [a site I'm logged into] in my Chrome and read [specific page or data] while I keep working. Pause and ask me before any click that submits a form, sends a message, or changes an account.",
+  "source": "Reddit",
+  "date": "Oct 1, 2026"
+ },
+ {
+  "slug": "operate-windows-apps-in-the-background-via-an-mcp-server",
+  "title_zh": "Operate Windows apps in the background via an MCP server",
+  "summary_zh": "The poster built an MCP server for Claude Code that operates Windows apps in the background, handling some Oracle and remote desktop cases but not apps like Win 11 Paint.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/operate-windows-apps-in-the-background-via-an-mcp-server",
+  "translated": false,
+  "prompt_en": "Build an MCP server for this machine that lets you operate Windows apps in the background through UI automation, with no mouse takeover. Test it on [app name, e.g. Notepad or a remote desktop session], and for each app report which controls you could read and click and which ones failed. Stop once you have a working server, a short README on how to connect it, and a list of known limitations. Ask me before running any action that would save, send, or delete data in an app.",
+  "source": "Reddit",
+  "date": "Oct 25, 2025"
+ },
+ {
+  "slug": "turn-a-dream-into-a-playable-web-game",
+  "title_zh": "Turn a dream into a playable web game",
+  "summary_zh": "The author used Claude Code over four hours of iterative design and play-testing to build a playable web game, Glass Divers, from a dream idea.",
+  "prompt_zh": "",
+  "category_zh": "游戏",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/turn-a-dream-into-a-playable-web-game",
+  "translated": false,
+  "prompt_en": "Help me turn this idea into a playable web game I can open in my browser: [describe your dream or game concept]. Start by proposing a short design with the core mechanic, controls and win/lose conditions, then build a first playable version in a single folder. Play-test it by running it, fix any bugs you find, and stop when I can play from start to finish; then tell me how to launch it and what you would improve next.",
+  "source": "Bluesky",
+  "date": "Nov 28, 2026"
+ },
+ {
+  "slug": "organize-messy-folders-and-notes-with-an-agent-librarian",
+  "title_zh": "Organize messy folders and notes with an agent librarian",
+  "summary_zh": "The writer uses Claude Code to compare related files, spot repeated material and show where versions diverged, reviewing its plan before it renames, moves or deletes anything.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/organize-messy-folders-and-notes-with-an-agent-librarian",
+  "translated": false,
+  "prompt_en": "Look through the folder [path to messy folder or notes] and compare related files to find duplicates, repeated material and different versions of the same document, showing where the versions diverge. Then write a proposed reorganization plan listing every rename, move and deletion you suggest. Do not rename, move or delete anything until I have reviewed the plan and approved it.",
+  "source": "xda-developers.com"
+ },
+ {
+  "slug": "write-a-full-romance-novel-from-a-bible-and-blueprint",
+  "title_zh": "Write a full romance novel from a bible and blueprint",
+  "summary_zh": "Christopher Penn gave Claude Code a writer's bible and blueprint, and it produced an outline then wrote the book chapter by chapter.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/write-a-full-romance-novel-from-a-bible-and-blueprint",
+  "translated": false,
+  "prompt_en": "I have a writer's bible and story blueprint for a [genre] novel in [path to files]. First read them and write a chapter-by-chapter outline of about [number] chapters for me to approve. After I approve, write the book one chapter at a time as separate files in [folder], keeping characters, tone and timeline consistent with the bible, and stop when every chapter is drafted and you've given me a short continuity check.",
+  "source": "trustinsights.ai",
+  "date": "Jan 1, 2026"
+ },
+ {
+  "slug": "let-codex-operate-an-android-phone-locally",
+  "title_zh": "Let Codex operate an Android phone locally",
+  "summary_zh": "The poster built an Android app that gives Codex computer use on the phone itself, so the agent can operate the device without adb.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/let-codex-operate-an-android-phone-locally",
+  "translated": false,
+  "prompt_en": "Help me build an Android app that lets an AI agent operate the phone it runs on, such as tapping, scrolling, typing and reading the screen, using Android's accessibility APIs rather than adb. Set up the project in [folder], implement a basic action loop, and build a debug APK. Stop when I can install it and have the agent complete one simple task like [example task, e.g. open Settings and turn on dark mode], and list the permissions I need to grant.",
+  "source": "Reddit",
+  "date": "Oct 23, 2026"
+ },
+ {
+  "slug": "build-a-remote-web-ide-for-codex-with-codex",
+  "title_zh": "Build a remote web IDE for Codex with Codex",
+  "summary_zh": "The author had Codex build a mobile/web UI with chat and autopilot to manage Codex remotely, though it still doesn't match the VS Code extension's behavior.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-remote-web-ide-for-codex-with-codex",
+  "translated": false,
+  "prompt_en": "Build me a simple mobile-friendly web UI in [folder] that lets me chat with and manage Codex sessions running on my computer from my phone, including starting tasks and an autopilot mode that keeps going until a task is done. Make it reachable only on [my home network or VPN] with a password. Stop when I can open it on my phone, send a task and see the result, and note any limitations compared with the desktop editor extension.",
+  "source": "Reddit",
+  "date": "Feb 27, 2026"
+ },
+ {
+  "slug": "build-a-film-industry-networking-platform-with-codex",
+  "title_zh": "Build a film-industry networking platform with Codex",
+  "summary_zh": "A commenter built a small professional-networking platform for the film industry with Codex, now used by real former film school students; another is making a Maplestory Worlds game.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-film-industry-networking-platform-with-codex",
+  "translated": false,
+  "prompt_en": "Build a small professional-networking web app for [community or industry, e.g. film school alumni] with profiles, skills, a searchable directory and a way to send connection requests. Use [preferred stack, or choose a simple one] and seed it with sample data in [folder]. Stop when I can run it locally, sign up, edit a profile and search for people, and give me steps to deploy it.",
+  "source": "Reddit",
+  "date": "Sep 28, 2026"
+ },
+ {
+  "slug": "build-a-menu-bar-app-showing-codex-and-claude-code-resets",
+  "title_zh": "Build a menu bar app showing Codex and Claude Code resets",
+  "summary_zh": "A commenter built a Mac menu bar app with Codex that shows when Codex and Claude Code usage limits reset.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex",
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-menu-bar-app-showing-codex-and-claude-code-resets",
+  "translated": false,
+  "prompt_en": "Build me a Mac menu bar app that shows when my usage limits reset for [AI tools I use, e.g. Codex and Claude Code]. Figure out where each tool exposes its usage or reset information locally or via its documented interface, and show a countdown for each in the menu bar dropdown. Stop when the app builds and runs showing real reset times, and tell me how to launch it at login.",
+  "source": "Reddit",
+  "date": "Nov 19, 2026"
+ },
+ {
+  "slug": "build-an-android-app-to-a-working-apk-in-two-prompts",
+  "title_zh": "Build an Android app to a working APK in two prompts",
+  "summary_zh": "The poster says Codex built an entire Android app from scratch to a working APK in two prompts.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-an-android-app-to-a-working-apk-in-two-prompts",
+  "translated": false,
+  "prompt_en": "Build an Android app from scratch in [folder] that does the following: [describe what your app should do]. Use a standard modern setup, and produce a debug APK I can install on my phone. Stop when the project builds without errors and tell me the APK location, how to install it and what to test first.",
+  "source": "Reddit",
+  "date": "Mar 28, 2026"
+ },
+ {
+  "slug": "build-and-submit-a-work-tracking-ios-app",
+  "title_zh": "Build and submit a work-tracking iOS app",
+  "summary_zh": "The author used Codex to build a personal work-in-progress tracking app, then had ChatGPT help upload it to App Store Connect and submit for review.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex",
+   "ChatGPT"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-and-submit-a-work-tracking-ios-app",
+  "translated": false,
+  "prompt_en": "Build an iOS app in [folder] for tracking my work in progress: [describe the fields and views you want, e.g. projects, status, notes, due dates]. Make it run in the simulator with data stored on the device. When it works, walk me through preparing it for App Store Connect, including icons, screenshots, privacy details and version info, and stop before uploading or submitting anything so I can review each step.",
+  "source": "Reddit",
+  "date": "Nov 23, 2026"
+ },
+ {
+  "slug": "build-a-company-booth-builder-web-app-in-a-day",
+  "title_zh": "Build a company booth builder web app in a day",
+  "summary_zh": "The author used Codex in VS Code to implement a booth builder web app for their company in a day.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex",
+   "ChatGPT"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-company-booth-builder-web-app-in-a-day",
+  "translated": false,
+  "prompt_en": "Build an internal web app for my company that lets people design a [trade show booth or similar layout] by dragging and placing items like [list of elements, e.g. walls, banners, tables, screens] on a grid. Include save, load and export to [image or PDF]. Stop when I can run it locally, create a sample layout and export it, then summarize what to polish next.",
+  "source": "Reddit",
+  "date": "May 2, 2026"
+ },
+ {
+  "slug": "let-two-codex-agents-coordinate-a-task-and-report-back",
+  "title_zh": "Let two Codex agents coordinate a task and report back",
+  "summary_zh": "The author leaves two Codex threads to work out a task together and report back when finished.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/let-two-codex-agents-coordinate-a-task-and-report-back",
+  "translated": false,
+  "prompt_en": "I want two Codex threads to work together on this task: [describe task and repo]. Set up one thread as [role, e.g. implementer] and the other as [role, e.g. reviewer], have them exchange notes in a shared file [path], and let them iterate until the work is done and tests pass. When finished, give me one short summary of what each did and any open questions, and don't push or merge anything without asking me.",
+  "source": "Reddit",
+  "date": "Nov 7, 2026"
+ },
+ {
+  "slug": "triage-a-1-600-email-inbox-and-diagnose-site-errors",
+  "title_zh": "Triage a 1,600-email inbox and diagnose site errors",
+  "summary_zh": "The author used Claude Code to search, categorize and bulk-close inbox emails, then SSH into servers for 15 sites to read error logs and diagnose problems, fixing four sites.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/triage-a-1-600-email-inbox-and-diagnose-site-errors",
+  "translated": false,
+  "prompt_en": "Help me triage my inbox of about [number] emails using [email access method, e.g. a Gmail export or connected mailbox]. Search and group them into categories like [categories, e.g. receipts, newsletters, alerts, needs reply], then show me the groups with counts and a proposed action for each. Before archiving or deleting anything in bulk, pause and show me exactly what you are about to close. Then, for any error alerts about my sites [site list], SSH into [server details] read-only, check the logs, and give me a diagnosis for each with a suggested fix. Ask before changing anything on a server.",
+  "source": "anchor.host"
+ },
+ {
+  "slug": "set-up-transactional-email-for-an-app",
+  "title_zh": "Set up transactional email for an app",
+  "summary_zh": "Claude Code set up transactional email for the author's app, added the sending domain's DNS records itself when asked, and built signup, password reset and receipt emails from one prompt.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/set-up-transactional-email-for-an-app",
+  "translated": false,
+  "prompt_en": "Set up transactional email for my app in [project folder] using [email provider, e.g. Resend or Postmark] with my sending domain [domain]. Build signup confirmation, password reset and purchase receipt emails that match my app's style, and wire them to the right events in the code. List the DNS records I need to add for the domain and show them to me before you change any DNS yourself. Before sending any real test email, pause and confirm the recipient with me. You're finished when all three emails send successfully to [test address].",
+  "source": "ryrob.com"
+ },
+ {
+  "slug": "organize-browser-bookmarks-into-categories",
+  "title_zh": "Organize browser bookmarks into categories",
+  "summary_zh": "Codex sorted 108 Chrome and Brave bookmarks into 13 categories and removed duplicate URLs, and the organization persisted after restarting Chrome.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/organize-browser-bookmarks-into-categories",
+  "translated": false,
+  "prompt_en": "Open my bookmarks in [Chrome, Brave, or both] and sort them into sensible categories, aiming for around [number] folders. Remove duplicate URLs, then give me a summary of the folders and how many bookmarks are in each. Before you rewrite or delete anything, back up my current bookmarks file and show me the planned categories so I can approve them. Finish by confirming the organization still shows after I restart the browser.",
+  "source": "note.com"
+ },
+ {
+  "slug": "pull-website-data-into-excel-for-p-l-statements",
+  "title_zh": "Pull website data into Excel for P&L statements",
+  "summary_zh": "A user had Gemini's agent mode gather data from different websites into Excel for business profit-and-loss statements, until hitting the monthly limit.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Gemini"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/pull-website-data-into-excel-for-p-l-statements",
+  "translated": false,
+  "prompt_en": "Use agent mode to gather [list the figures, e.g. monthly revenue, ad spend, fees] from these sites: [list of websites or portals]. Put it all into one Excel-ready spreadsheet organized for a profit-and-loss statement for [month or period], with one row per line item and a column showing the source. Stop when every line item is filled or flagged as missing, and pause before logging into any account or submitting anything.",
+  "source": "Reddit",
+  "date": "Nov 23, 2025"
+ },
+ {
+  "slug": "sort-utility-bills-in-gmail-into-folders",
+  "title_zh": "Sort utility bills in Gmail into folders",
+  "summary_zh": "Gemini Spark created folders and moved utility invoices in Gmail, though it required permission at each step.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Gemini"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/sort-utility-bills-in-gmail-into-folders",
+  "translated": false,
+  "prompt_en": "Search my Gmail for utility bills and invoices from [provider names, e.g. electric, water, internet] from [time period]. Create a folder (label) for each provider and move the matching emails into it. Before creating folders or moving messages, show me the plan and the number of emails in each, and don't delete anything. Finish with a short list of what ended up where.",
+  "source": "Reddit",
+  "date": "May 29, 2026"
  }
 ]

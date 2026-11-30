@@ -29940,5 +29940,321 @@
   "prompt_en": "Search my Gmail for utility bills and invoices from [provider names, e.g. electric, water, internet] from [time period]. Create a folder (label) for each provider and move the matching emails into it. Before creating folders or moving messages, show me the plan and the number of emails in each, and don't delete anything. Finish with a short list of what ended up where.",
   "source": "Reddit",
   "date": "May 29, 2026"
+ },
+ {
+  "slug": "find-hotel-rooms-and-fill-a-tcgplayer-cart",
+  "title_zh": "Find hotel rooms and fill a TCGplayer cart",
+  "summary_zh": "Comet searched for hotels near the San Diego Convention Center within dates and a price cap in about 30 seconds, and priced a card deck into a TCGplayer cart.",
+  "prompt_zh": "",
+  "category_zh": "出行与旅行",
+  "agents": [
+   "Perplexity Comet",
+   "ChatGPT Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/find-hotel-rooms-and-fill-a-tcgplayer-cart",
+  "translated": false,
+  "prompt_en": "Find hotels near [venue or landmark] in [city] for [check-in date] to [check-out date], under [price] per night, and list the best [number] with price, distance, and rating. Then open [store site] and add the cards or items from my list [paste list] to a cart, choosing the cheapest acceptable listings. Stop at the cart and show me the total. Do not check out or book anything.",
+  "source": "tech.yahoo.com"
+ },
+ {
+  "slug": "build-software-and-continue-browser-tasks-on-a-cloud-compute",
+  "title_zh": "Build software and continue browser tasks on a cloud computer",
+  "summary_zh": "The user had an autonomous agent build Midnight Commander on its cloud computer and continue browser tasks like shopping after signing in on its virtual computer.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-software-and-continue-browser-tasks-on-a-cloud-compute",
+  "translated": false,
+  "prompt_en": "On your cloud computer, download and build [software name] from source, and tell me how you got it running and which commands you used. Then open a browser on that computer and stop at the sign-in page for [website] so I can log in myself. After I sign in, continue with [task, e.g. finding and comparing items to buy]. Pause and show me everything before you pay for anything or submit any form.",
+  "source": "Reddit",
+  "date": "Nov 26, 2026"
+ },
+ {
+  "slug": "file-voice-notes-to-an-obsidian-kanban-board",
+  "title_zh": "File voice notes to an Obsidian Kanban board",
+  "summary_zh": "Voice notes are transcribed and sent to Hermes, which confirms on Telegram and files them in Obsidian Kanban; it also helped build a homelab dashboard and Cloudflare tunnel.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Hermes Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/file-voice-notes-to-an-obsidian-kanban-board",
+  "translated": false,
+  "prompt_en": "When I send you a transcribed voice note on Telegram, confirm receipt there, then turn it into a card on the Kanban board in my Obsidian vault at [vault path]. Put it in the right column, such as [column names], with a clear title and the details from the note. You are done when the card exists and you have replied with its title and column. Do not delete or move existing cards without asking me.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "talk-to-your-agent-by-voice-through-an-ios-shortcut",
+  "title_zh": "Talk to your agent by voice through an iOS shortcut",
+  "summary_zh": "An iOS shortcut sends voice to Hermes, which replies via iOS text-to-speech for morning summaries, home assistant status, and as a Siri replacement.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Hermes Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/talk-to-your-agent-by-voice-through-an-ios-shortcut",
+  "translated": false,
+  "prompt_en": "Help me set up an iOS Shortcut that records my voice, sends the transcript to you, and reads your reply aloud with iOS text-to-speech. Give me the exact steps and the endpoint or webhook settings to use with [my Hermes setup]. Then tune your replies for speech for these uses: a morning summary of [calendar, weather, tasks], the status of [home assistant devices], and general questions. Confirm with me before taking any action such as controlling a device.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "run-a-voice-assistant-in-a-discord-voice-channel",
+  "title_zh": "Run a voice assistant in a Discord voice channel",
+  "summary_zh": "Hermes joins a Discord voice channel, transcribes speech with a local speech-to-text server, and replies aloud through text-to-speech.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Hermes Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-a-voice-assistant-in-a-discord-voice-channel",
+  "translated": false,
+  "prompt_en": "Help me set up a voice assistant that joins the Discord voice channel [channel name] on my server. It should transcribe what I say using my local speech-to-text server at [address], answer in short spoken replies, and play them back with text-to-speech. Walk me through the configuration and test it with one spoken question. Ask me before it takes any action beyond answering.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "keep-an-assistant-s-long-term-memory-in-obsidian",
+  "title_zh": "Keep an assistant's long-term memory in Obsidian",
+  "summary_zh": "Hermes reads from and writes to an Obsidian vault, creating and updating daily notes autonomously as the assistant's long-term memory.",
+  "prompt_zh": "",
+  "category_zh": "研究与分析",
+  "agents": [
+   "Hermes Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/keep-an-assistant-s-long-term-memory-in-obsidian",
+  "translated": false,
+  "prompt_en": "Use my Obsidian vault at [vault path] as your long-term memory. At the end of each day, create or update a daily note with what we worked on, decisions I made, and open follow-ups, and read recent notes before answering questions so you remember context. You are done when today's note exists and links to any related notes. Do not rewrite or delete my own notes, only add to them.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "auto-delete-discourse-posts-and-republish-them-to-an-alt-acc",
+  "title_zh": "Auto-delete discourse posts and republish them to an alt account",
+  "summary_zh": "The author gives an agent their Bluesky app password so it deletes their posts about discourse and republishes them to an obscure alt account.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/auto-delete-discourse-posts-and-republish-them-to-an-alt-acc",
+  "translated": false,
+  "prompt_en": "Using my [Bluesky handle] account, find my posts from [date range] that are about [topic, e.g. online discourse]. List them for me first, then wait for my approval before doing anything. Once I approve, republish each approved post to my alt account [alt handle] and delete the originals from the main account, pausing to show me the batch before any deletion. Use the app password I'm giving you only for this task, and finish with a summary of what was moved and what was skipped.",
+  "source": "Bluesky",
+  "date": "Nov 29, 2026"
+ },
+ {
+  "slug": "add-explanatory-summary-comments-to-every-file-in-a-codebase",
+  "title_zh": "Add explanatory summary comments to every file in a codebase",
+  "summary_zh": "A developer used Cursor's Background Agent with Claude 4 Opus to go through the codebase and add file-top notes on purpose, references, and possible refactors.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Cursor",
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/add-explanatory-summary-comments-to-every-file-in-a-codebase",
+  "translated": false,
+  "prompt_en": "Go through every source file in [repo or folder] and add a short comment block at the top of each file covering its purpose, which other files or modules it references or is used by, and any refactors you'd suggest. Do not change any code logic, only add comments, using the comment style for each language. When every file is done, open a pull request for me to review and summarize which files you skipped, such as generated or vendored ones.",
+  "source": "Reddit",
+  "date": "Jun 27, 2025"
+ },
+ {
+  "slug": "turn-plain-english-ideas-into-working-n8n-workflows",
+  "title_zh": "Turn plain-English ideas into working n8n workflows",
+  "summary_zh": "A personal agent builds n8n automations from descriptions, runs each node, checks outputs and fixes breaks; used for three months.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "n8n"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/turn-plain-english-ideas-into-working-n8n-workflows",
+  "translated": false,
+  "prompt_en": "Build an n8n workflow that does this: [describe the automation in plain English, including trigger, steps, and apps involved]. Create it node by node, run each node with test data, check the output, and fix anything that breaks. You are done when the full workflow runs end to end successfully, and then give me a short summary of what each node does. Pause and show me before any step that sends messages, writes to live systems, or deletes data.",
+  "source": "Reddit",
+  "date": "Apr 14, 2026"
+ },
+ {
+  "slug": "pick-and-read-markdown-files-with-an-n8n-agent",
+  "title_zh": "Pick and read markdown files with an n8n agent",
+  "summary_zh": "The poster tried n8n's agent node to choose a .md file from JSON summaries and read it from disk, but found it performed poorly.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "n8n"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/pick-and-read-markdown-files-with-an-n8n-agent",
+  "translated": false,
+  "prompt_en": "Help me set up an n8n AI Agent node that looks at a JSON list of file summaries from [folder path], picks the markdown file most relevant to the question [my question], and reads that file from disk to answer. Include a clear system prompt and tool descriptions so the agent selects the right file reliably. Test it with three sample questions and report which file it chose each time, and stop once it picks correctly on all three.",
+  "source": "Reddit",
+  "date": "Feb 21, 2025"
+ },
+ {
+  "slug": "test-a-conversational-sdr-agent-in-n8n",
+  "title_zh": "Test a conversational SDR agent in n8n",
+  "summary_zh": "The poster wired an n8n agent with email and CRM tools for an SDR-style conversation, but testing showed conversation history wasn't preserved.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "n8n"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/test-a-conversational-sdr-agent-in-n8n",
+  "translated": false,
+  "prompt_en": "Build an n8n workflow with an AI Agent node acting as an SDR for [my company and offer], with tools to send email via [email provider] and look up and update contacts in [CRM]. Add a memory node keyed on [email address or thread ID] so the agent keeps conversation history across replies. Test with a three-message conversation and confirm earlier messages are remembered; keep email sending in draft mode or require my approval before anything is actually sent.",
+  "source": "Reddit",
+  "date": "Apr 10, 2025"
+ },
+ {
+  "slug": "orchestrate-claude-agent-runs-in-production-n8n-workflows",
+  "title_zh": "Orchestrate Claude agent runs in production n8n workflows",
+  "summary_zh": "The poster has built production n8n workflows with the Claude API for six months, with n8n starting the agent, routing outputs and writing results to other services.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "n8n",
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/orchestrate-claude-agent-runs-in-production-n8n-workflows",
+  "translated": false,
+  "prompt_en": "Design an n8n workflow that is triggered by [event, e.g. new form submission or incoming email], sends the data to the Claude API with the instructions [what Claude should do], then routes the output based on [conditions] and writes results to [destination, e.g. Google Sheets, Slack, or CRM]. Add error handling and a retry for failed API calls. The job is finished when a test run flows end to end and I can see the result in [destination]; show me before any step that sends messages or overwrites existing data.",
+  "source": "Reddit",
+  "date": "Apr 28, 2026"
+ },
+ {
+  "slug": "rewrite-legacy-scientific-software-with-a-code-modernization",
+  "title_zh": "Rewrite legacy scientific software with a code modernization plugin",
+  "summary_zh": "A write-up on using Claude Code's code modernization plugin to rewrite scientific software with agents, verifying results rather than reading the code.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/rewrite-legacy-scientific-software-with-a-code-modernization",
+  "translated": false,
+  "prompt_en": "Help me modernize this legacy code in [folder path], written in [old language, e.g. Fortran], into [target language]. First write tests or capture reference outputs from the existing code on [sample inputs], then rewrite it module by module and compare the new outputs against the references. You're done when all the results match within [tolerance], and give me a short report of any differences. Ask me before deleting any original files.",
+  "date": "Nov 25, 2026"
+ },
+ {
+  "slug": "complete-the-annual-bookkeeping-checklist-for-the-accountant",
+  "title_zh": "Complete the annual bookkeeping checklist for the accountant",
+  "summary_zh": "A company owner had Claude Code answer a 37-question accountant checklist by searching Gmail, querying Companies House, pulling Xero invoices and fixing a ~£5,000 balance discrepancy.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/complete-the-annual-bookkeeping-checklist-for-the-accountant",
+  "translated": false,
+  "prompt_en": "My accountant sent a year-end checklist in [file path]. For each question, find the answer using my [email account], [company registry], and [accounting software export or folder], and note where you found it. Flag any balance that doesn't reconcile and explain the likely cause. You're done when every question has an answer or a clear flag for me to resolve. Don't send anything to the accountant or change any records without showing me first.",
+  "source": "wow.pjh.is",
+  "date": "Nov 29, 2026"
+ },
+ {
+  "slug": "run-spoken-instructions-from-telegram-voice-notes",
+  "title_zh": "Run spoken instructions from Telegram voice notes",
+  "summary_zh": "An OpenClaw user sends Telegram voice notes; a trigger word makes the agent transcribe them, show what it heard, and carry out the instruction.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-spoken-instructions-from-telegram-voice-notes",
+  "translated": false,
+  "prompt_en": "Set up my Telegram so that when I send a voice note starting with the trigger word [trigger word], you transcribe it and reply with exactly what you heard. Then wait for my 'ok' before carrying out the instruction. You're done when I can send a test voice note like '[example instruction]' and see it transcribed, confirmed, and completed. Always pause before sending messages, spending money, or deleting anything.",
+  "source": "openclaw.turtleand.com",
+  "date": "Nov 29, 2026"
+ },
+ {
+  "slug": "transcribe-meeting-recordings-in-a-group-chat-bot",
+  "title_zh": "Transcribe meeting recordings in a group chat bot",
+  "summary_zh": "A contributor added an audio-to-text tool to a QQ group chat agent so it could turn a 58MB meeting recording into minutes, which worked end to end in production.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/transcribe-meeting-recordings-in-a-group-chat-bot",
+  "translated": false,
+  "prompt_en": "In my chat bot project at [folder path], add a tool that takes an uploaded meeting recording ([format, e.g. mp3], up to [size] MB) and turns it into text, then into meeting minutes with attendees, decisions, and action items. Use [speech-to-text service or local model] and split long files if needed. You're done when a sample recording in [path] produces minutes end to end, and show me the plan before changing any existing code.",
+  "source": "github.com",
+  "date": "Nov 29, 2026"
+ },
+ {
+  "slug": "search-public-filings-with-an-agent",
+  "title_zh": "Search public filings with an agent",
+  "summary_zh": "A poster has an agent searching public filings, which worked the previous night, though it sometimes needed workarounds when it didn't follow instructions exactly.",
+  "prompt_zh": "",
+  "category_zh": "研究与分析",
+  "agents": [
+   "Zapier Agents"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/search-public-filings-with-an-agent",
+  "translated": false,
+  "prompt_en": "Search public filings from [source, e.g. SEC EDGAR or Companies House] for [company or topic] covering [date range]. Pull out [specific details, e.g. risk factors, executive changes, revenue figures] and give me a table with each finding and a link to the filing. You're done when you've covered all matching filings. If you can't follow a step exactly, tell me what workaround you used rather than silently substituting.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "let-an-agent-build-and-verify-a-project-on-its-own-linux-ser",
+  "title_zh": "Let an agent build and verify a project on its own Linux server",
+  "summary_zh": "The author gave Hermes Agent a remote Ubuntu VM where it inspected the machine, made a workspace, wrote a project, ran the code, documented it and verified the result.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Hermes Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/let-an-agent-build-and-verify-a-project-on-its-own-linux-ser",
+  "translated": false,
+  "prompt_en": "Connect to my remote Ubuntu server at [server address] and first inspect the machine (OS version, installed tools, disk space). Then create a workspace folder, build a small [project idea, e.g. a command-line tool that does X] in [language], run it to confirm it works, and write a short README explaining how to use it. Finish by showing me the test output and a summary of what you built, and pause and ask me before installing system-wide packages or deleting any files.",
+  "source": "medium.com"
+ },
+ {
+  "slug": "rebook-flights-from-a-war-zone-with-a-browser-agent",
+  "title_zh": "Rebook flights from a war zone with a browser agent",
+  "summary_zh": "The poster tried Claude Code with Chrome to wait for a human and message the airline to rebook their flight, but the run hit rate limits during the waiting step.",
+  "prompt_zh": "",
+  "category_zh": "出行与旅行",
+  "agents": [
+   "Claude Code",
+   "Claude in Chrome"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/rebook-flights-from-a-war-zone-with-a-browser-agent",
+  "translated": false,
+  "prompt_en": "Open the [airline name] website and sign in with my account for booking [confirmation code]. My flight on [date] was disrupted, so find the rebooking or contact option and prepare a request to move me to the next available flight to [destination], preferably before [date/time]. Pause and show me the exact message or rebooking choice before you submit anything, and tell me if you hit a waiting step or queue so I can decide how long to keep it going.",
+  "source": "Reddit",
+  "date": "Feb 1, 2025"
+ },
+ {
+  "slug": "book-a-united-flight-through-an-agent-with-step-approval",
+  "title_zh": "Book a United flight through an agent with step approval",
+  "summary_zh": "The poster had an agent book a United flight, approving each step, but the airline later canceled the booking two days before departure; the agent was just a script with API calls.",
+  "prompt_zh": "",
+  "category_zh": "出行与旅行",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/book-a-united-flight-through-an-agent-with-step-approval",
+  "translated": false,
+  "prompt_en": "Find me a [airline, e.g. United] flight from [origin] to [destination] departing on [date], with a budget up to [price] and a preference for [nonstop/morning/aisle seat]. Show me the top two or three options with price, times and fare rules, then pause for my approval before you enter passenger details or payment. After I approve each step, complete the booking and give me the confirmation number, and remind me to check the booking status directly on the airline's site a few days later.",
+  "source": "Reddit",
+  "date": "Nov 27, 2025"
  }
 ]

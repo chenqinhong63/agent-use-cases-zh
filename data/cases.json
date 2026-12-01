@@ -30256,5 +30256,144 @@
   "prompt_en": "Find me a [airline, e.g. United] flight from [origin] to [destination] departing on [date], with a budget up to [price] and a preference for [nonstop/morning/aisle seat]. Show me the top two or three options with price, times and fare rules, then pause for my approval before you enter passenger details or payment. After I approve each step, complete the booking and give me the confirmation number, and remind me to check the booking status directly on the airline's site a few days later.",
   "source": "Reddit",
   "date": "Nov 27, 2025"
+ },
+ {
+  "slug": "run-a-personal-agent-for-email-calendar-expenses-and-appoint",
+  "title_zh": "Run a personal agent for email, calendar, expenses and appointments",
+  "summary_zh": "A user onboarded a Microsoft Scout agent named Red that triages email, schedules calendar items, files expenses, books appointments, monitors EV charge, and handles multi-step reports.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Microsoft Scout",
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-a-personal-agent-for-email-calendar-expenses-and-appoint",
+  "translated": false,
+  "prompt_en": "Act as my personal assistant. Each weekday morning, go through my inbox and give me a short list of what needs a reply, what can wait, and what is junk. Then check my calendar for [this week] and propose slots for [tasks or meetings I need to schedule], and collect any receipts you find into an expense list for [expense system or spreadsheet]. Pause and show me any reply, calendar invite, expense submission, or booking before you send or confirm it, and stop once I have the morning summary and a list of drafts waiting for approval.",
+  "source": "teamsinsider.show"
+ },
+ {
+  "slug": "find-and-book-cheaper-flights-and-hotels-for-a-family-trip",
+  "title_zh": "Find and book cheaper flights and hotels for a family trip",
+  "summary_zh": "The post claims Claude can book hotels and flights for a family trip, with an example where it found a cheaper flight and booked it.",
+  "prompt_zh": "",
+  "category_zh": "出行与旅行",
+  "agents": [
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/find-and-book-cheaper-flights-and-hotels-for-a-family-trip",
+  "translated": false,
+  "prompt_en": "I'm planning a family trip to [destination] from [departure city] for [number] travelers, leaving around [dates] and returning around [dates]. Search [airline sites or booking sites] for the cheapest sensible flights and for hotels under [budget per night] near [area or attraction], and compare at least three options of each by total price, travel time, and cancellation terms. Do not enter payment details or complete any booking; stop at the checkout page and show me your recommended flight and hotel with the full price breakdown so I can approve before anything is purchased.",
+  "source": "Reddit",
+  "date": "Nov 7, 2026"
+ },
+ {
+  "slug": "automate-article-creation-and-social-posting",
+  "title_zh": "Automate article creation and social posting",
+  "summary_zh": "The author rebuilt their article generation system as an authorized API app with Replit Agent v2 and connected it to Make, automating articles, media and social posts.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Replit Agent",
+   "Make"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/automate-article-creation-and-social-posting",
+  "translated": false,
+  "prompt_en": "Build me an app that generates [type of article, e.g. blog posts] on [topic or niche], creates a matching image for each one, and exposes an authorized API endpoint protected by a secret key. Then give me a webhook-ready output so I can connect it to Make and have it post to [social platforms]. You're done when I can trigger one article from a test request and see the article text, image URL and a draft social post returned. Pause and show me before anything is actually published to a social account.",
+  "source": "theaiautomators.com"
+ },
+ {
+  "slug": "build-client-apps-and-saas-tools-with-an-agent",
+  "title_zh": "Build client apps and SaaS tools with an agent",
+  "summary_zh": "A reviewer built 24 apps with Replit Agent over three months, including a feedback tool made during a client call and a SaaS app with about 500 daily users; the agent failed on a simple sorting function.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Replit Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-client-apps-and-saas-tools-with-an-agent",
+  "translated": false,
+  "prompt_en": "I need a small web app for [specific need, e.g. collecting client feedback during a call]. Build a working first version with [key features, e.g. a simple form, a list of responses, and a shareable link], and deploy it so I can open it in a browser. You're done when I can use the live link end to end and you've listed anything you're unsure works correctly. Test any sorting, filtering or calculation logic with a few sample cases and show me the results.",
+  "source": "aitoolbriefing.com"
+ },
+ {
+  "slug": "buy-business-supplies-and-launch-ad-campaigns",
+  "title_zh": "Buy business supplies and launch ad campaigns",
+  "summary_zh": "Replit Agent buys supplies via Stripe Link and Visa and launches Google Ads campaigns for an electronics business, with the owner approving each purchase.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Replit Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/buy-business-supplies-and-launch-ad-campaigns",
+  "translated": false,
+  "prompt_en": "I run a [type of business, e.g. small electronics shop]. Research suppliers for [items I need to restock] and put together a shortlist with prices, shipping times and total cost for [quantity]. Then draft a Google Ads campaign plan with keywords, ad copy and a daily budget of [amount]. Do not buy anything or launch any campaign. Pause and show me the exact order or ad setup for my approval first.",
+  "source": "techbytes.app"
+ },
+ {
+  "slug": "sort-receipt-photos-for-tax-season-prep",
+  "title_zh": "Sort receipt photos for tax-season prep",
+  "summary_zh": "Poster uses AI to sort a messy pile of receipt photos into categories, then checks every category manually before they go to a spreadsheet or tax preparer.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/sort-receipt-photos-for-tax-season-prep",
+  "translated": false,
+  "prompt_en": "I'm attaching a pile of receipt photos from [tax year]. For each one, read the date, vendor, and total, and sort it into one of these categories: [e.g. medical, charitable, home office, business meals, other]. Give me a table I can paste into a spreadsheet, and flag any receipt that is blurry, ambiguous, or that you categorized with low confidence. Don't guess at unreadable amounts; mark them as needing my review so I can check every category before it goes to [my tax preparer].",
+  "source": "Reddit"
+ },
+ {
+  "slug": "manage-sandboxed-coding-agents-like-tickets",
+  "title_zh": "Manage sandboxed coding agents like tickets",
+  "summary_zh": "Symphony lets a developer assign work to sandboxed coding agents and track them like tickets.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/manage-sandboxed-coding-agents-like-tickets",
+  "translated": false,
+  "prompt_en": "I have a list of tasks for my project in [repo name or issue tracker]. Take [3 specific tasks], work on each one in its own isolated branch or sandbox, and give me a status list showing which are in progress, ready for review, or blocked. Finish when each task has a summary of changes and test results, and do not merge anything without showing me the diff first.",
+  "date": "Nov 30, 2026"
+ },
+ {
+  "slug": "automate-browser-tasks-with-a-local-llm-agent",
+  "title_zh": "Automate browser tasks with a local-LLM agent",
+  "summary_zh": "WebBrain is an open-source browser agent that runs on local models (Ollama, llama.cpp) to carry out tasks in the browser.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/automate-browser-tasks-with-a-local-llm-agent",
+  "translated": false,
+  "prompt_en": "Using a local model running through [Ollama or llama.cpp], open [website] in my browser and [task, e.g. find the pricing page and list every plan with its price]. Tell me each step before you take it, and finish by giving me the result as a short list. Pause and show me what you are about to do before submitting any form, sending any message, or buying anything.",
+  "date": "Nov 29, 2026"
+ },
+ {
+  "slug": "score-and-route-inbound-sales-leads-automatically",
+  "title_zh": "Score and route inbound sales leads automatically",
+  "summary_zh": "An n8n agent scores web-form leads 0–100 for a client's sales team, sending 70+ to sales and others to nurture, syncing to Google Sheets and Slack; delay fell from 48h to ~2 minutes.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "n8n",
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/score-and-route-inbound-sales-leads-automatically",
+  "translated": false,
+  "prompt_en": "Build an n8n workflow that triggers when someone submits my [web form or CRM] and scores the lead 0-100 using an AI step based on [my scoring criteria, e.g. company size, role, budget, urgency]. Leads scoring [70] or higher should go to [sales rep or channel]; the rest go to a nurture list. Log every lead and score to [Google Sheet] and post a Slack message to [channel]. Run it on a test lead and show me the result before activating it, and don't send any real messages until I approve.",
+  "source": "community.n8n.io"
  }
 ]

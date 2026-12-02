@@ -30395,5 +30395,420 @@
   "translated": false,
   "prompt_en": "Build an n8n workflow that triggers when someone submits my [web form or CRM] and scores the lead 0-100 using an AI step based on [my scoring criteria, e.g. company size, role, budget, urgency]. Leads scoring [70] or higher should go to [sales rep or channel]; the rest go to a nurture list. Log every lead and score to [Google Sheet] and post a Slack message to [channel]. Run it on a test lead and show me the result before activating it, and don't send any real messages until I approve.",
   "source": "community.n8n.io"
+ },
+ {
+  "slug": "rebuild-dune-2000-as-an-open-source-game-with-claude-code",
+  "title_zh": "Rebuild Dune 2000 as an open-source game with Claude Code",
+  "summary_zh": "An author used Claude Code for programming and Blender scripts for 3D models in the OpenD2K open-source Dune 2000 rebuild.",
+  "prompt_zh": "",
+  "category_zh": "游戏",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/rebuild-dune-2000-as-an-open-source-game-with-claude-code",
+  "translated": false,
+  "prompt_en": "I want to rebuild the classic game [game title] as an open-source project in [language/engine]. Start by proposing a project structure and a short roadmap, then build a first playable milestone: [e.g. map rendering and unit movement]. If you need 3D or art assets, write Blender scripts to generate placeholders. Stop when I can run the project locally and see that milestone working, and give me the run instructions.",
+  "source": "Bluesky",
+  "date": "Nov 30, 2026"
+ },
+ {
+  "slug": "run-devops-incident-response-and-monitoring-with-zapier-agen",
+  "title_zh": "Run DevOps incident response and monitoring with Zapier Agents",
+  "summary_zh": "A DevOps team uses Zapier Agents in production for incident response, proactive monitoring, and a daily 8 AM check that posts a summary to the team channel; incident response needed many guardrails.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Zapier Agents"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-devops-incident-response-and-monitoring-with-zapier-agen",
+  "translated": false,
+  "prompt_en": "Build an agent that runs every weekday at 8 AM, checks [monitoring tool/alerts source] for overnight issues, and posts a short summary to [Slack channel]. Then add a second agent that triages incoming [incident alerts], but limit it to read-only actions and drafting suggested next steps. Before it takes any action that changes something, such as paging someone, restarting a service, or closing an incident, it must pause and ask me for approval. Finish by showing me a test run of the daily summary.",
+  "source": "techresolve.blog",
+  "date": "Mar 4, 2026"
+ },
+ {
+  "slug": "fill-out-a-uscis-i-751-form-with-chatgpt",
+  "title_zh": "Fill out a USCIS I-751 form with ChatGPT",
+  "summary_zh": "A poster gave a blank I-751 form to ChatGPT, which asked the right questions and filled it out correctly for free, replacing a paid service.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "ChatGPT"
+  ],
+  "accounts": 4,
+  "url": "https://agentusecases.ai/use-case/fill-out-a-uscis-i-751-form-with-chatgpt",
+  "translated": false,
+  "prompt_en": "I need to complete [form name and number, e.g. USCIS I-751]. I'll paste or upload the blank form. Go through it section by section, ask me one set of questions at a time in plain language, and explain anything confusing. When we're done, give me a clean list of answers for each field, flag anything I should verify against official instructions or ask an attorney about, and don't assume any facts I haven't given you.",
+  "source": "Reddit",
+  "date": "Mar 3, 2026"
+ },
+ {
+  "slug": "request-congressional-help-with-uscis-case-using-chatgpt",
+  "title_zh": "Request congressional help with USCIS case using ChatGPT",
+  "summary_zh": "A user asked ChatGPT to help them request help from a congressman, then filled out the privacy form and submitted proof to USCIS.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "ChatGPT"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/request-congressional-help-with-uscis-case-using-chatgpt",
+  "translated": false,
+  "prompt_en": "I have a pending [case type] with [agency] that has been stuck since [date], receipt number [number]. Help me write a polite, factual request for assistance to my congressional representative [name], and explain how their casework office works. Also walk me through the privacy release form they'll need and list which proof of my case I should attach. Show me the full draft before I send anything.",
+  "source": "Reddit",
+  "date": "Jul 11, 2026"
+ },
+ {
+  "slug": "run-a-real-estate-agency-with-five-no-code-ai-agents",
+  "title_zh": "Run a real estate agency with five no-code AI agents",
+  "summary_zh": "A builder used Relevance AI, Make and Airtable agents to send house recommendations, book viewings, make confirmation calls, post to social media and handle post-sale documentation.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Make"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-a-real-estate-agency-with-five-no-code-ai-agents",
+  "translated": false,
+  "prompt_en": "Help me set up a Make scenario for my [real estate or other appointment-based business] that reads new leads from [Airtable base or CRM], picks three matching [listings or products], and drafts a recommendation email with a link to book a viewing. Show me each draft and wait for my approval before any email, call, or social post goes out. Finish when one test lead gets a draft and a booking link.",
+  "source": "readray.ai",
+  "date": "Dec 9, 2025"
+ },
+ {
+  "slug": "triage-customer-complaint-emails-and-log-sentiment-automatic",
+  "title_zh": "Triage customer complaint emails and log sentiment automatically",
+  "summary_zh": "A Make AI workflow extracts complaint types and sentiment from 500 daily emails into Google Sheets, and a triage pattern creates GitHub tickets and Slack notifications.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Make"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/triage-customer-complaint-emails-and-log-sentiment-automatic",
+  "translated": false,
+  "prompt_en": "Build a Make scenario that watches [support inbox] for new emails, has an AI step label each as a complaint type from [list of categories] with a sentiment of positive, neutral, or negative, and adds a row to [Google Sheet]. For negative complaints, draft a ticket in [GitHub repo or ticket tool] and a [Slack channel] message, but show me both before creating or sending them. Finish when five test emails are logged correctly.",
+  "source": "neurosignal.tech"
+ },
+ {
+  "slug": "let-ai-agents-explore-dating-compatibility-for-you",
+  "title_zh": "Let AI agents explore dating compatibility for you",
+  "summary_zh": "The poster built an experimental dating app where users' agents interact on their behalf and surface topics that might not come up in early dating conversation.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/let-ai-agents-explore-dating-compatibility-for-you",
+  "translated": false,
+  "prompt_en": "Help me build a small prototype where two AI agents each represent a person using a profile I write ([interests, values, dealbreakers, communication style]) and hold a short simulated conversation. When they finish, have the app output a list of [5] topics where the two people align or might clash that early dates would not usually surface. Use made-up sample profiles for testing, keep all data local, and stop once I can run it with two example profiles and read the summary.",
+  "source": "Reddit",
+  "date": "Feb 1, 2025"
+ },
+ {
+  "slug": "automate-enterprise-prospecting-and-outreach",
+  "title_zh": "Automate enterprise prospecting and outreach",
+  "summary_zh": "A sales team built an automated prospecting engine with n8n, Lemlist, a CRM and Claude to qualify leads and write emails, monitoring target companies' job boards; they report 29 new enterprise customers.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "n8n",
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/automate-enterprise-prospecting-and-outreach",
+  "translated": false,
+  "prompt_en": "Help me build an n8n workflow that finds outreach opportunities at my target companies. It should check [list of target companies] for new job postings related to [role or signal that suggests need for my product], look up the right contact in [CRM or enrichment tool], and use an AI step to draft a short personalized email referencing the posting. Send the drafts to [Slack channel or Google Sheet] for my approval and do not send any emails automatically; the job is done when I can review a batch of drafts each morning.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "automate-lead-generation-and-qualification",
+  "title_zh": "Automate lead generation and qualification",
+  "summary_zh": "A workflow scrapes LinkedIn and company databases, qualifies leads and enriches contact data, delivering hundreds of qualified leads weekly to save sales time.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/automate-lead-generation-and-qualification",
+  "translated": false,
+  "prompt_en": "Build me an n8n workflow that generates and qualifies leads weekly for [my business and ideal customer description]. It should pull companies and contacts from [sources such as LinkedIn search export, Apollo, or a company database], filter them against these criteria: [industry, size, location, role], enrich each with [email, company details], and write the results to [Google Sheet or CRM]. Finish when a weekly run produces a clean list of qualified leads, and ask me before anything is sent to those contacts.",
+  "source": "Reddit",
+  "date": "Jul 1, 2025"
+ },
+ {
+  "slug": "build-a-gpu-gantt-chart-component-with-ai-agents",
+  "title_zh": "Build a GPU Gantt chart component with AI agents",
+  "summary_zh": "The author built Tachlon, a Rust/WASM Gantt chart component, entirely with AI assistance using their own agent platform and a speed harness to catch regressions.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-gpu-gantt-chart-component-with-ai-agents",
+  "translated": false,
+  "prompt_en": "I want to build a [type of UI component, e.g. Gantt chart] in [language/stack, e.g. Rust compiled to WASM]. Start by proposing a short plan and a benchmark script that measures [performance metric, e.g. render time with 10,000 rows], then build the component step by step and rerun the benchmark after each change. Stop when the component works in a demo page and the benchmark shows no regressions, and give me a summary of the results.",
+  "source": "HN",
+  "date": "Dec 1, 2026"
+ },
+ {
+  "slug": "find-buyers-and-draft-outreach-emails-for-founders",
+  "title_zh": "Find buyers and draft outreach emails for founders",
+  "summary_zh": "Case is an AI cofounder that runs dozens of parallel browser agents from one brief to find buyers and draft emails the founder approves before sending.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/find-buyers-and-draft-outreach-emails-for-founders",
+  "translated": false,
+  "prompt_en": "I'm building [product or business] for [target customer type]. Research [number, e.g. 30] likely buyers that fit this profile, find a contact and a specific reason each one might care, and draft a short personalized outreach email for each. Put everything in a spreadsheet and do not send any email; show me the drafts so I can approve them first.",
+  "source": "HN",
+  "date": "Dec 1, 2026"
+ },
+ {
+  "slug": "generate-a-project-explainer-website-with-an-agent",
+  "title_zh": "Generate a project explainer website with an agent",
+  "summary_zh": "Tip: have the coding agent generate a human-facing website explaining a non-trivial codebase, easier to reason about than folders of Markdown.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/generate-a-project-explainer-website-with-an-agent",
+  "translated": false,
+  "prompt_en": "Read through the codebase in [path to project] and build a single-page explainer website for a human newcomer. It should cover the architecture, the main modules and how they connect, how data flows, and how to run and change the project, with simple diagrams where they help. Save it as static HTML files in a folder called [folder name] and tell me how to open it.",
+  "source": "Bluesky",
+  "date": "Dec 1, 2026"
+ },
+ {
+  "slug": "book-hotels-through-conversation-in-google-ai-mode",
+  "title_zh": "Book hotels through conversation in Google AI Mode",
+  "summary_zh": "Google's AI Mode lets US users find a hotel conversationally, pick a room, review cancellation policy, and complete the booking with Google Pay.",
+  "prompt_zh": "",
+  "category_zh": "出行与旅行",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/book-hotels-through-conversation-in-google-ai-mode",
+  "translated": false,
+  "prompt_en": "Help me find a hotel in [city] for [check-in date] to [check-out date], for [number] guests, with a budget of about [price] per night and these must-haves: [e.g. free cancellation, near downtown]. Compare 3 options, then walk me through room types and the cancellation policy for the one I choose. Stop before payment and show me the full booking details and total price so I can confirm.",
+  "source": "techcrunch.com",
+  "date": "Aug 27, 2026"
+ },
+ {
+  "slug": "book-business-flights-hotels-and-cars-from-claude-or-chatgpt",
+  "title_zh": "Book business flights, hotels and cars from Claude or ChatGPT",
+  "summary_zh": "Otto, a business-travel agent, searches and books flights, hotels and rental cars after user confirmation and keeps servicing the trip; vendor description, no customer story.",
+  "prompt_zh": "",
+  "category_zh": "出行与旅行",
+  "agents": [
+   "Claude",
+   "ChatGPT"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/book-business-flights-hotels-and-cars-from-claude-or-chatgpt",
+  "translated": false,
+  "prompt_en": "I need to book a business trip: [origin] to [destination], leaving [date] and returning [date], with a hotel near [meeting location] and a rental car if it makes sense. My preferences are [airline, seat, hotel tier, budget]. Give me 2 or 3 options for each part with prices and policies, then pause and ask me to confirm before booking anything.",
+  "source": "ottotheagent.com"
+ },
+ {
+  "slug": "browse-and-book-hotels-flights-and-tours-with-chatgpt-agent",
+  "title_zh": "Browse and book hotels, flights and tours with ChatGPT Agent",
+  "summary_zh": "ChatGPT's Agent Mode can log into booking sites, compare prices, build itineraries and make bookings; the post is a launch write-up, not a specific completed booking.",
+  "prompt_zh": "",
+  "category_zh": "出行与旅行",
+  "agents": [
+   "ChatGPT Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/browse-and-book-hotels-flights-and-tours-with-chatgpt-agent",
+  "translated": false,
+  "prompt_en": "Plan a [number]-day trip to [destination] for [number] travelers from [dates], with a budget of [amount]. Compare flights, hotels and [tours or activities] across booking sites, and build a day-by-day itinerary with prices and links. Do not book or enter payment details; stop and show me the exact choices and total cost for approval first.",
+  "source": "hospitality.today"
+ },
+ {
+  "slug": "automate-the-full-seo-workflow-from-crawl-to-cms-publish",
+  "title_zh": "Automate the full SEO workflow from crawl to CMS publish",
+  "summary_zh": "The poster says their system crawls the site, does keyword and competitor gap research, writes linked articles, generates images and publishes to the CMS.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/automate-the-full-seo-workflow-from-crawl-to-cms-publish",
+  "translated": false,
+  "prompt_en": "For my site at [URL or project path], crawl the pages, research keywords and competitor gaps for [topic or niche], and propose a list of [number] articles. Then draft each approved article with internal links to existing pages and suggest an image for each. Save them as drafts in [CMS or folder] and do not publish anything live without showing me first.",
+  "source": "Reddit",
+  "date": "Apr 1, 2025"
+ },
+ {
+  "slug": "prepare-and-schedule-approved-social-media-posts-with-an-age",
+  "title_zh": "Prepare and schedule approved social media posts with an agent",
+  "summary_zh": "Replies say an agent can prepare content and schedule approved posts, including carousels, across platforms.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/prepare-and-schedule-approved-social-media-posts-with-an-age",
+  "translated": false,
+  "prompt_en": "Every [day/week], prepare [number] social posts for [brand] on [platforms], including carousels where useful, based on [topics or content source]. Send the drafts to me for approval. Only schedule the ones I approve, and never publish anything without my sign-off.",
+  "source": "Reddit",
+  "date": "Nov 27, 2025"
+ },
+ {
+  "slug": "plan-execute-and-review-coding-agent-work-as-files",
+  "title_zh": "Plan, execute and review coding-agent work as files",
+  "summary_zh": "Nightshift has a coding agent brainstorm a punch list, work through it while parking decisions, and leave per-item receipts on disk for team review.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex",
+   "Claude Code",
+   "Cursor"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/plan-execute-and-review-coding-agent-work-as-files",
+  "translated": false,
+  "prompt_en": "In my repo at [path or project name], brainstorm a punch list of [goal, e.g. cleanup tasks or small features] and save it as a file called punchlist.md. Then work through the items one at a time; when you hit a decision that needs me, write it to a decisions.md file and move on instead of guessing. For each finished item, save a short receipt file in a receipts folder showing what changed, why, and how you checked it. Stop when every item is either done or parked, and do not push or merge anything without showing me first.",
+  "source": "HN",
+  "date": "Dec 1, 2026"
+ },
+ {
+  "slug": "build-a-bot-to-snag-hard-to-get-restaurant-reservations",
+  "title_zh": "Build a bot to snag hard-to-get restaurant reservations",
+  "summary_zh": "George Xing built a bot on Resy's reverse-engineered API to book Carbone; a test booking worked but the Carbone slot was gone and he got banned.",
+  "prompt_zh": "",
+  "category_zh": "出行与旅行",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-bot-to-snag-hard-to-get-restaurant-reservations",
+  "translated": false,
+  "prompt_en": "I want a reservation at [restaurant] on [date range] for [party size] at [time window]. Check the booking platform [Resy/OpenTable] through its normal public interface at a polite rate, no more than [once every X minutes], and alert me as soon as a matching table opens. Do not use anything that violates the site's terms, and before you confirm any booking, pause and show me the slot and details so I can approve. Stop once I approve a booking or after [end date].",
+  "source": "georgexing.substack.com"
+ },
+ {
+  "slug": "extract-invoice-data-for-accounting-with-an-agent",
+  "title_zh": "Extract invoice data for accounting with an agent",
+  "summary_zh": "A Codex agent reads invoices and extracts vendor, date, amount, invoice number and type, leaving out payroll and tax payments it is unsure about.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/extract-invoice-data-for-accounting-with-an-agent",
+  "translated": false,
+  "prompt_en": "Read every invoice file in [folder path] and write a spreadsheet (CSV) with one row per invoice: vendor, date, amount, invoice number, and type of expense. Leave out anything that looks like a payroll or tax payment, or that you are unsure about, and list those in a separate file called needs-review.csv with a note on why. You are done when every file appears in one of the two lists; do not rename or delete any of my files.",
+  "source": "Reddit",
+  "date": "Nov 24, 2026"
+ },
+ {
+  "slug": "analyze-rental-deals-with-live-market-data",
+  "title_zh": "Analyze rental deals with live market data",
+  "summary_zh": "The poster built a free tool so Claude can run BRRRR analysis, flip analysis, sensitivity testing and side-by-side deal comparisons using live market data.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/analyze-rental-deals-with-live-market-data",
+  "translated": false,
+  "prompt_en": "Help me analyze a rental property at [address or listing link]. Pull current market data for rent, comparable sales and taxes in [city], then run a BRRRR analysis using a purchase price of [price], rehab budget of [amount] and financing terms of [terms]. Also run a flip analysis and a sensitivity test on rent and rehab cost, and finish with a one-page summary table of cash-on-cash return, equity and a go or no-go recommendation.",
+  "source": "Reddit",
+  "date": "Apr 1, 2026"
+ },
+ {
+  "slug": "hunt-for-an-apartment-across-rental-platforms-and-message-li",
+  "title_zh": "Hunt for an apartment across rental platforms and message listings",
+  "summary_zh": "The poster used Perplexity's Computer to monitor rental platforms in LA and message listings, though some outreach went to already-rented places.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Perplexity Comet"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/hunt-for-an-apartment-across-rental-platforms-and-message-li",
+  "translated": false,
+  "prompt_en": "Search [rental sites, e.g. Zillow, Craigslist, Apartments.com] for apartments in [city or neighborhoods] under [budget] with [bedrooms, pet policy, other must-haves]. Skip any listing marked rented, pending or unavailable. For each good match, draft a short inquiry message, but pause and show me the list and drafts before sending anything. Finish with a table of the listings with price, address, link and the status of each message.",
+  "source": "Reddit",
+  "date": "Jun 1, 2026"
+ },
+ {
+  "slug": "automate-stock-research-into-markdown-reports",
+  "title_zh": "Automate stock research into markdown reports",
+  "summary_zh": "The author built an agent that pulls data from multiple financial sources, cross-checks it and writes reports with metrics, catalysts, risks and technicals, cutting due diligence from over 30 minutes to under 2.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/automate-stock-research-into-markdown-reports",
+  "translated": false,
+  "prompt_en": "Build me a small tool that takes a stock ticker like [ticker] and writes a markdown research report to a file. Pull data from [data sources or free APIs I have access to], cross-check key numbers across at least two sources, and flag any that disagree. The report should cover key metrics, upcoming catalysts, risks and technical levels. Run it on [ticker] to prove it works and show me the output file.",
+  "source": "Reddit",
+  "date": "Jul 16, 2025"
+ },
+ {
+  "slug": "screen-stocks-with-an-ai-agent-in-a-paper-trading-account",
+  "title_zh": "Screen stocks with an AI agent in a paper-trading account",
+  "summary_zh": "The author built a screener using GPT and Gemini APIs and Financial Modeling Prep data to surface stocks with context, tracking signals in a Trading 212 paper account.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Gemini"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/screen-stocks-with-an-ai-agent-in-a-paper-trading-account",
+  "translated": false,
+  "prompt_en": "Build me a stock screener that pulls fundamentals from [data provider, e.g. Financial Modeling Prep] and uses an LLM API to explain why each stock passed, with context from recent news. Screen for [criteria, e.g. market cap, growth, valuation] and log each signal with date and price to a CSV so I can track it in a paper-trading account, not real money. Run it once and show me the top [number] results with the reasoning.",
+  "source": "Reddit",
+  "date": "Apr 27, 2026"
+ },
+ {
+  "slug": "run-a-munger-style-investing-agent-on-a-tracker-portfolio",
+  "title_zh": "Run a Munger-style investing agent on a tracker portfolio",
+  "summary_zh": "The poster built an agent around Charlie Munger's principles fed with real-time economic data, running a modeled portfolio of 19 holdings with about 8% gain at posting.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-a-munger-style-investing-agent-on-a-tracker-portfolio",
+  "translated": false,
+  "prompt_en": "Build me an investing agent based on [investor, e.g. Charlie Munger]'s principles, such as quality businesses, a margin of safety and avoiding mistakes. Feed it real-time economic data from [source] and have it manage a modeled portfolio of [number] holdings starting at [amount], paper only. Each run should log buy, hold or sell reasoning and compare performance against [benchmark, e.g. S&P 500]. Show me the first portfolio and its rationale when done.",
+  "source": "Reddit",
+  "date": "Jul 29, 2026"
+ },
+ {
+  "slug": "research-stocks-with-claude-copying-broker-data-by-hand",
+  "title_zh": "Research stocks with Claude, copying broker data by hand",
+  "summary_zh": "The poster uses Claude to read earnings reports, compare valuations and take quick macro views, but finds pasting broker data in and acting separately clunky.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/research-stocks-with-claude-copying-broker-data-by-hand",
+  "translated": false,
+  "prompt_en": "I'm pasting in [earnings report text or holdings and broker data]. Summarize the key results, compare valuations against [peer companies], and give me a short view on how [macro factor, e.g. interest rates] affects these positions. List the main risks and what you'd want to check next. Don't tell me to buy or sell; give me a one-page summary I can use for my own decision.",
+  "source": "Reddit",
+  "date": "Apr 29, 2026"
  }
 ]

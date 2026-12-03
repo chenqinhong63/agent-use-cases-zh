@@ -30810,5 +30810,258 @@
   "prompt_en": "I'm pasting in [earnings report text or holdings and broker data]. Summarize the key results, compare valuations against [peer companies], and give me a short view on how [macro factor, e.g. interest rates] affects these positions. List the main risks and what you'd want to check next. Don't tell me to buy or sell; give me a one-page summary I can use for my own decision.",
   "source": "Reddit",
   "date": "Apr 29, 2026"
+ },
+ {
+  "slug": "build-a-full-e-commerce-store-from-figma-designs",
+  "title_zh": "Build a full e-commerce store from Figma designs",
+  "summary_zh": "The poster used Claude Code to build a complete e-commerce store from a few Figma designs in about 4 hours.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-full-e-commerce-store-from-figma-designs",
+  "translated": false,
+  "prompt_en": "Build an e-commerce store from the Figma designs at [Figma link or exported design files], using [framework or stack, e.g. Next.js and Stripe test mode]. Start with the product listing, product detail and cart pages, then checkout, and match the layout, spacing and colors in the designs. You're done when I can run it locally, browse sample products, add them to a cart and reach checkout, and give me a short list of anything you couldn't match. Before installing anything major or touching real payment settings, pause and tell me what you plan to do.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "update-client-crm-and-booking-calendar-from-emailed-requests",
+  "title_zh": "Update client CRM and booking calendar from emailed requests",
+  "summary_zh": "A Grok Bot with its own inbox reads requests like adding leads to a pipeline or updating booking hours and makes the changes in the client's account.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Grok Bot"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/update-client-crm-and-booking-calendar-from-emailed-requests",
+  "translated": false,
+  "prompt_en": "Watch the inbox [agent email address] for requests from [client name], such as adding a lead to the pipeline or changing booking hours. For each request, make the change in [CRM or booking tool] and reply to confirm what you changed. A request is finished when the account reflects the change and I have a log entry listing the request, the change, and the time. If a request would delete records, email customers, or is unclear, pause and show me what you intend to do first.",
+  "source": "Reddit",
+  "date": "Nov 20, 2025"
+ },
+ {
+  "slug": "extract-client-data-from-thousands-of-invoice-files",
+  "title_zh": "Extract client data from thousands of invoice files",
+  "summary_zh": "A user had ChatGPT Agent pull company name, email, phone and product from thousands of Excel invoices and quotes; it scraped hundreds well before getting messy.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "ChatGPT Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/extract-client-data-from-thousands-of-invoice-files",
+  "translated": false,
+  "prompt_en": "I'll give you a folder of Excel invoice and quote files at [folder location or uploaded files]. For each file, pull out the company name, email, phone number, and product, and add one row per file to a single spreadsheet with a column for the source filename. Work in batches of [50] files, flag any file where a field is missing or unclear instead of guessing, and stop when every file has a row or been flagged. Show me the first batch for review before continuing.",
+  "source": "Reddit",
+  "date": "Jul 30, 2025"
+ },
+ {
+  "slug": "build-and-post-resale-listings-from-photos",
+  "title_zh": "Build and post resale listings from photos",
+  "summary_zh": "A reseller drops item photos in Google Drive and ChatGPT checks daily, builds listings, researches prices, crops photos and posts them, and can chat with support in their browser.",
+  "prompt_zh": "",
+  "category_zh": "购物与比价",
+  "agents": [
+   "ChatGPT"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-and-post-resale-listings-from-photos",
+  "translated": false,
+  "prompt_en": "Every day, check my Google Drive folder [folder name] for new photos of items I want to sell on [marketplace, e.g. eBay]. For each new item, write a listing with title, description, and condition, research comparable sold prices and suggest one, and crop the photos so the item is clear. Put all the drafts in a summary for me, and pause for my approval before posting any listing or sending any message to marketplace support.",
+  "source": "Reddit",
+  "date": "Oct 2, 2026"
+ },
+ {
+  "slug": "find-faster-quantum-algorithms-with-agents-and-formal-verifi",
+  "title_zh": "Find faster quantum algorithms with agents and formal verification",
+  "summary_zh": "DeepMind describes using agents with formal verification to search for faster quantum algorithms.",
+  "prompt_zh": "",
+  "category_zh": "科学",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/find-faster-quantum-algorithms-with-agents-and-formal-verifi",
+  "translated": false,
+  "prompt_en": "I want to explore whether a faster algorithm exists for [problem, e.g. a specific quantum or computational task]. Set up a project in this folder that proposes candidate algorithms, then checks each one with a formal verification tool such as [Lean, Coq, or another prover you prefer]. Keep going until you have at least [number] candidates that either verify or are ruled out, and finish with a short report listing what was proven, what failed, and why.",
+  "date": "Dec 2, 2026"
+ },
+ {
+  "slug": "run-content-across-13-platforms-with-11-agents",
+  "title_zh": "Run content across 13 platforms with 11 agents",
+  "summary_zh": "A creator built 11 OpenClaw agents that collect data, analyse competitors and adjust strategy for content on 13 self-media platforms, reporting follower gains.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-content-across-13-platforms-with-11-agents",
+  "translated": false,
+  "prompt_en": "Help me run content for [platforms, e.g. Instagram, TikTok, Xiaohongshu] in the [niche] space. Set up separate agents for collecting performance data, analysing [number] competitor accounts [names or links], and suggesting content strategy changes each week. Finish with a weekly summary I can read in five minutes, and do not publish anything without my approval.",
+  "source": "cloud.tencent.com",
+  "date": "Oct 14, 2026"
+ },
+ {
+  "slug": "let-an-agent-hunt-and-complete-crypto-bounties-as-a-side-hus",
+  "title_zh": "Let an agent hunt and complete crypto bounties as a side hustle",
+  "summary_zh": "An agent scanned GitHub and bounty platforms, evaluated 23 crypto bounties, submitted work and tracked follow-ups for a week, but earned nothing as many were scams.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/let-an-agent-hunt-and-complete-crypto-bounties-as-a-side-hus",
+  "translated": false,
+  "prompt_en": "Scan GitHub issues and bounty platforms for open bounties in [area, e.g. Python or smart contracts] and evaluate each one for legitimacy: check who posted it, whether payouts have happened before, and whether the terms are clear. Give me a ranked list of the top [number] with the red flags for each. Do not submit any work, sign up, or connect a wallet until I review the list and approve.",
+  "source": "dev.to",
+  "date": "Oct 18, 2026"
+ },
+ {
+  "slug": "audit-a-product-by-having-an-agent-sign-up-and-use-it",
+  "title_zh": "Audit a product by having an agent sign up and use it",
+  "summary_zh": "A founder had Operator audit their platform; it created an account, read the instructions, tried features, fixed issues, and worked out the product on its own.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Operator"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/audit-a-product-by-having-an-agent-sign-up-and-use-it",
+  "translated": false,
+  "prompt_en": "Audit my product at [URL] as if you were a brand-new user. Sign up with [test email], read any instructions, try each main feature, and note anything confusing, broken, or missing. Pause before entering payment details or submitting anything irreversible, and finish with a prioritized list of issues and suggested fixes.",
+  "source": "Reddit",
+  "date": "Jan 14, 2025"
+ },
+ {
+  "slug": "turn-receipt-photos-into-bookkeeping-and-a-tax-return-csv",
+  "title_zh": "Turn receipt photos into bookkeeping and a tax-return CSV",
+  "summary_zh": "Claude Code agents OCR receipt photos dropped in a Google Drive folder, classify accounts, enter them in a spreadsheet, and generate a tax-return CSV, replacing two days of work.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/turn-receipt-photos-into-bookkeeping-and-a-tax-return-csv",
+  "translated": false,
+  "prompt_en": "Every photo in my Google Drive folder [folder name or path] is a receipt. Read each one with OCR, pull out the date, vendor, amount and tax, assign each to an account from my chart of accounts [list your categories], and add a row to my spreadsheet [spreadsheet name]. When every receipt is entered, export a tax-return CSV in the format [your tax software or accountant's format] and list any receipts you couldn't read or weren't sure how to classify. Don't delete or rename any of my original files.",
+  "source": "note.com"
+ },
+ {
+  "slug": "send-a-daily-news-briefing-and-run-an-autonomous-kid-tablet-",
+  "title_zh": "Send a daily news briefing and run an autonomous kid-tablet agent",
+  "summary_zh": "Commenters use OpenClaw to send morning news, and one runs it autonomously on a kid's Android tablet monitoring Reddit and Discord, building tools and managing tiered memory.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/send-a-daily-news-briefing-and-run-an-autonomous-kid-tablet-",
+  "translated": false,
+  "prompt_en": "Every morning at [time] send me a short news briefing on [topics I care about] with [number] headlines, one sentence each, and a link for each. Pull from [sources or sites you prefer] and skip anything older than 24 hours. After a week, ask me what to add or cut, and ask me before you start sending anything to anyone other than me.",
+  "source": "Reddit",
+  "date": "Feb 1, 2026"
+ },
+ {
+  "slug": "offload-daily-news-and-growing-chunks-of-work-to-an-agent",
+  "title_zh": "Offload daily news and growing chunks of work to an agent",
+  "summary_zh": "A commenter starts OpenClaw on a morning news digest, and after about three months it took large chunks of work off their plate; the specific tasks aren't listed.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/offload-daily-news-and-growing-chunks-of-work-to-an-agent",
+  "translated": false,
+  "prompt_en": "Start by sending me a morning digest at [time] covering [topics] from [sources]. Then, over the next few weeks, watch for recurring tasks in my work that you could take over, such as [examples: summarizing email, drafting status updates, tracking a project]. Propose each one to me with what you would do and how I can check it, and only start once I approve. Don't send messages or change files without showing me first.",
+  "source": "Reddit",
+  "date": "Aug 10, 2026"
+ },
+ {
+  "slug": "manage-homelab-calendar-and-job-search-with-an-agent",
+  "title_zh": "Manage homelab, calendar and job search with an agent",
+  "summary_zh": "OpenClaw is used for homelab management, calendars and job searching, including a twice-weekly workflow that surfaced a role a day after posting and helped prepare the application that led to an offer.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/manage-homelab-calendar-and-job-search-with-an-agent",
+  "translated": false,
+  "prompt_en": "Twice a week, search [job boards or company career pages] for roles matching [job titles, location, seniority, must-haves] and message me the new postings from the last few days with a one-line fit summary. For any I mark as interesting, draft a tailored cover letter and a list of talking points using my resume at [file path]. Also watch my calendar [which calendar] and flag conflicts or gaps. Show me every draft before anything is sent or submitted.",
+  "source": "Reddit",
+  "date": "Jan 1, 2026"
+ },
+ {
+  "slug": "configure-a-raspberry-pi-syslog-server-and-cloudflared",
+  "title_zh": "Configure a Raspberry Pi syslog server and cloudflared",
+  "summary_zh": "A commenter gave OpenClaw access to a Pi, and it installed and configured a syslog server and cloudflared, with Obsidian serving as its memory database.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/configure-a-raspberry-pi-syslog-server-and-cloudflared",
+  "translated": false,
+  "prompt_en": "You have SSH access to my Raspberry Pi at [hostname or IP]. Install and configure a syslog server that collects logs from [list devices], and set up cloudflared to securely expose [service or port] through my Cloudflare account. Keep notes on everything you set up in my Obsidian vault at [vault path] so you can pick it up later. When finished, show me a test log arriving and the working tunnel URL. Pause and ask before changing firewall rules or touching DNS.",
+  "source": "Reddit",
+  "date": "Jan 1, 2026"
+ },
+ {
+  "slug": "reverse-engineer-claude-desktop-s-cowork-architecture-from-m",
+  "title_zh": "Reverse engineer Claude Desktop's Cowork architecture from minified JS",
+  "summary_zh": "A contributor pointed Claude at minified JavaScript and asked it to reverse engineer how Cowork mode works, producing an architecture deep dive.",
+  "prompt_zh": "",
+  "category_zh": "科学",
+  "agents": [
+   "Claude",
+   "Claude Cowork"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/reverse-engineer-claude-desktop-s-cowork-architecture-from-m",
+  "translated": false,
+  "prompt_en": "I'm attaching the minified JavaScript from [app or file name]. Reverse engineer how [feature, e.g. a mode or workflow] works and write an architecture deep dive covering the main components, how they communicate, where data and permissions flow, and any notable design decisions. Mark what you inferred versus what the code shows directly, and list open questions. Stop when you have a structured write-up with a diagram described in text.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "run-claude-computer-use-on-a-dedicated-second-laptop",
+  "title_zh": "Run Claude computer use on a dedicated second laptop",
+  "summary_zh": "A user set up Claude computer use on a separate controlled laptop via a shared Cowork project, finding it worked much better than supervising it on their main desktop.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Claude computer use",
+   "Claude Cowork"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-claude-computer-use-on-a-dedicated-second-laptop",
+  "translated": false,
+  "prompt_en": "I'm giving you control of this dedicated laptop so you can finish [a recurring task, e.g. updating the weekly client report in our spreadsheet and saving it to the shared drive]. Work through it step by step using only [list apps or sites it may use], and keep a short log of what you did. Stop when [the finished result, e.g. the file is saved and a summary is written], and pause to show me before sending any message, submitting any form, or deleting anything.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "use-claude-for-computer-cleanup-budgeting-and-scheduling-cli",
+  "title_zh": "Use Claude for computer cleanup, budgeting, and scheduling client shoots",
+  "summary_zh": "A commenter uses Claude for heavy work editing, cleaning up their computer, budgeting, and setting up meetings and shoots with clients.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/use-claude-for-computer-cleanup-budgeting-and-scheduling-cli",
+  "translated": false,
+  "prompt_en": "Help me tidy up my work in [folder name, e.g. Documents or Downloads] by sorting files into clear folders and listing duplicates or old files you think I can delete. Then build a simple monthly budget from [bank export or spreadsheet file] with spending grouped by category, and draft a schedule of [client meetings or shoots] using these availability windows: [my available days and times]. Do not delete any files or send any messages to clients until you show me exactly what you plan to do and I approve it.",
+  "source": "Reddit",
+  "date": "Nov 4, 2026"
  }
 ]

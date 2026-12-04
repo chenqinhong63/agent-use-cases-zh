@@ -31063,5 +31063,546 @@
   "prompt_en": "Help me tidy up my work in [folder name, e.g. Documents or Downloads] by sorting files into clear folders and listing duplicates or old files you think I can delete. Then build a simple monthly budget from [bank export or spreadsheet file] with spending grouped by category, and draft a schedule of [client meetings or shoots] using these availability windows: [my available days and times]. Do not delete any files or send any messages to clients until you show me exactly what you plan to do and I approve it.",
   "source": "Reddit",
   "date": "Nov 4, 2026"
+ },
+ {
+  "slug": "draft-a-client-technical-memo-on-statistical-methodology",
+  "title_zh": "Draft a client technical memo on statistical methodology",
+  "summary_zh": "An ops user had Claude Code write a technical memo documenting a complex statistical method, then iterated on it with colleagues' tracked-change comments converted to markdown.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/draft-a-client-technical-memo-on-statistical-methodology",
+  "translated": false,
+  "prompt_en": "Using the files in [folder path], write a technical memo for [client or audience] documenting [statistical method or analysis]. Cover the purpose, assumptions, step-by-step method, formulas, limitations and an example, in markdown at [output file name]. Then I will give you colleagues' comments from [comments file]; revise the memo to address each one and list what you changed.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "run-a-d-d-game-as-dungeon-master-and-a-consulting-business",
+  "title_zh": "Run a D&D game as Dungeon Master and a consulting business",
+  "summary_zh": "Commenters used Claude Code as Dungeon Master in Foundry VTT, to build AI characters with memory, and to run a consulting business on an Obsidian knowledge base.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-a-d-d-game-as-dungeon-master-and-a-consulting-business",
+  "translated": false,
+  "prompt_en": "Help me run [a tabletop RPG session / a small business] using the notes in [folder path]. Read the existing notes first, then act as [Dungeon Master for a game with these characters and setting: details / my operations assistant who keeps client records and task lists up to date]. Save what happens or what we decide back into the notes as you go, so the next session picks up where we stopped. Start by summarizing what you found and ask me what to do first.",
+  "source": "Reddit",
+  "date": "Aug 1, 2026"
+ },
+ {
+  "slug": "add-hard-coded-portuguese-subtitles-to-a-movie",
+  "title_zh": "Add hard-coded Portuguese subtitles to a movie",
+  "summary_zh": "A user had Claude Code burn Brazilian Portuguese subtitles into the 1995 film Casper for a neighbor who didn't speak English.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/add-hard-coded-portuguese-subtitles-to-a-movie",
+  "translated": false,
+  "prompt_en": "I have a video file at [file path] and want [language] subtitles burned permanently into it. Check whether I have ffmpeg and a subtitle file; if there is no subtitle file, create one by transcribing the audio and translating it into [language], and save it as a separate .srt file I can review. Then render a new video at [output file name] with the subtitles hard-coded, leaving the original untouched. Finish by checking a few timestamps in the output and telling me where the file is.",
+  "source": "Reddit",
+  "date": "Mar 1, 2026"
+ },
+ {
+  "slug": "add-test-cases-for-a-feature-change-in-legacy-python",
+  "title_zh": "Add test cases for a feature change in legacy Python",
+  "summary_zh": "The poster asked Claude Code to write test cases for a feature change in a legacy Python SaaS codebase.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/add-test-cases-for-a-feature-change-in-legacy-python",
+  "translated": false,
+  "prompt_en": "In this codebase, I am changing [feature or behavior] in [file or module]. First read the existing code and any existing tests to learn the conventions, then write test cases covering the new behavior, edge cases, and anything the change might break. Run the test suite and report which tests pass and fail. Do not modify the application code without showing me the change first.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "research-a-company-and-plan-interview-strategy",
+  "title_zh": "Research a company and plan interview strategy",
+  "summary_zh": "Claude researched the employer and helped build an interview game plan emphasizing customer service, which the author credits with landing an IT job.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/research-a-company-and-plan-interview-strategy",
+  "translated": false,
+  "prompt_en": "I have an interview for [job title] at [company] on [date]. Research the company: what they do, their customers, recent news, and their culture, using this job posting: [paste posting]. Then build me an interview game plan with likely questions, talking points drawn from my background [paste short summary], emphasis on [strength, e.g. customer service], and five smart questions to ask them. Finish with a one-page cheat sheet I can review right before the interview.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "negotiate-out-the-door-car-prices-with-dealers-anonymously",
+  "title_zh": "Negotiate out-the-door car prices with dealers anonymously",
+  "summary_zh": "CarEdge's AI agent contacts dealers for the buyer to negotiate an out-the-door price while hiding the buyer's identity; the CEO cites about $1,500 savings.",
+  "prompt_zh": "",
+  "category_zh": "购物与比价",
+  "agents": [
+   "ChatGPT"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/negotiate-out-the-door-car-prices-with-dealers-anonymously",
+  "translated": false,
+  "prompt_en": "I want to buy a new [make/model/trim] near [city/zip]. Find [4-5] dealerships' online contact forms or email addresses and draft a message to each asking for a written out-the-door price including all fees, without sharing my name or phone number. Pause and show me each message before sending anything, and when replies come in, put them in a comparison table sorted by total price.",
+  "source": "wtoc.com",
+  "date": "Oct 22, 2025"
+ },
+ {
+  "slug": "price-shop-a-camera-lens-across-10-retailers",
+  "title_zh": "Price-shop a camera lens across 10 retailers",
+  "summary_zh": "ChatGPT Agent compared a Sony lens across 10 retailers with coupons and shipping, returning a ranked sheet in about 12 minutes; Amazon blocked it.",
+  "prompt_zh": "",
+  "category_zh": "购物与比价",
+  "agents": [
+   "ChatGPT Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/price-shop-a-camera-lens-across-10-retailers",
+  "translated": false,
+  "prompt_en": "Find the best total price for a [product name and model number] across [10] retailers, including current coupons, shipping cost and the return policy. Return a spreadsheet ranked by final price with links, and note any sites that blocked you. Stop at the cart and don't buy anything or enter payment details.",
+  "source": "chadesheppard.com"
+ },
+ {
+  "slug": "collect-valid-local-coupons-from-a-coupon-site",
+  "title_zh": "Collect valid local coupons from a coupon site",
+  "summary_zh": "ChatGPT Agent crawled coupon links for Great Clips in Austin, skipped expired and duplicate ones, and returned about 50 valid coupons.",
+  "prompt_zh": "",
+  "category_zh": "购物与比价",
+  "agents": [
+   "ChatGPT Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/collect-valid-local-coupons-from-a-coupon-site",
+  "translated": false,
+  "prompt_en": "Find current coupons for [business name] in [city] on [coupon site or sites]. Open each coupon, skip anything expired or duplicated, and give me a clean list with the offer, the expiration date, any conditions, and the link. Stop once you have [number] valid coupons or have run out of sources.",
+  "source": "stephenwthomas.com"
+ },
+ {
+  "slug": "analyze-large-data-files-and-clean-up-spreadsheets",
+  "title_zh": "Analyze large data files and clean up spreadsheets",
+  "summary_zh": "Users report using Codex for data analysis on large files, writing Stata code, and formatting, sorting and deduplicating files.",
+  "prompt_zh": "",
+  "category_zh": "研究与分析",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/analyze-large-data-files-and-clean-up-spreadsheets",
+  "translated": false,
+  "prompt_en": "In the folder [path], open [file name(s)] and clean them up: remove duplicate rows based on [column], sort by [column], and standardize formatting for [dates, names, or other fields]. Save the result as a new file without changing the original, and write a short summary of what changed and how many rows were removed. If analysis is needed, also write [Stata/Python/R] code that produces [the summary or statistic you want].",
+  "source": "Reddit",
+  "date": "Dec 23, 2025"
+ },
+ {
+  "slug": "check-unused-credit-card-benefits-monthly",
+  "title_zh": "Check unused credit card benefits monthly",
+  "summary_zh": "A user has Codex run a monthly automation that checks for unused credit card benefits so they don't go to waste.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/check-unused-credit-card-benefits-monthly",
+  "translated": false,
+  "prompt_en": "Set up a monthly automation that reviews my credit card benefits for [card names] and checks which ones I haven't used this period, such as [travel credits, dining credits, streaming credits]. Each month, give me a short list of unused benefits, their expiry dates and how to redeem them. Only read information I provide or have logged in to share; never make purchases or change account settings.",
+  "source": "Reddit",
+  "date": "Jun 3, 2026"
+ },
+ {
+  "slug": "build-a-streamlining-app-with-ui-from-simple-prompts",
+  "title_zh": "Build a streamlining app with UI from simple prompts",
+  "summary_zh": "A user asked Codex to build an app; it created it, built the UI and tweaked it from simple instructions.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-streamlining-app-with-ui-from-simple-prompts",
+  "translated": false,
+  "prompt_en": "Build me a simple [web/desktop/mobile] app that [describe what it does] in a new folder called [project name]. Make a clean UI with [key screens or features], run it so I can see it, then let me ask for tweaks. You're done when the app launches without errors and includes a short README on how to run it.",
+  "source": "Reddit",
+  "date": "Feb 3, 2026"
+ },
+ {
+  "slug": "create-blender-animations",
+  "title_zh": "Create Blender animations",
+  "summary_zh": "A commenter says Codex can work with Blender to create animations.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/create-blender-animations",
+  "translated": false,
+  "prompt_en": "Help me create a Blender animation of [describe the scene and motion], about [number] seconds long. Write the Blender Python script, run it if you can, and save the project as [file name] along with a rendered preview. Tell me which parts need my manual adjustments, and ask before overwriting any existing files.",
+  "source": "Reddit",
+  "date": "Jul 15, 2026"
+ },
+ {
+  "slug": "find-contact-information-online",
+  "title_zh": "Find contact information online",
+  "summary_zh": "A commenter used Codex CLI to find contact information from the internet.",
+  "prompt_zh": "",
+  "category_zh": "研究与分析",
+  "agents": [
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/find-contact-information-online",
+  "translated": false,
+  "prompt_en": "Find publicly listed contact information for [person, role or organization] by searching the web. Collect [email, phone, or contact form link] with the source URL for each, and mark how confident you are that it is current. Save the results to [file name], and don't send any messages or submit any forms.",
+  "source": "Reddit",
+  "date": "Jan 3, 2026"
+ },
+ {
+  "slug": "automate-web-page-tasks-in-the-browser",
+  "title_zh": "Automate web page tasks in the browser",
+  "summary_zh": "A user had Comet open stories in tabs, add items to an Amazon cart, interact with a help agent and work with LinkedIn Sales Navigator fields.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Perplexity Comet"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/automate-web-page-tasks-in-the-browser",
+  "translated": false,
+  "prompt_en": "On my current page, [describe the repetitive task, e.g. open the top [number] stories in new tabs, fill in fields on [site], or add [items] to my cart]. Work through the list and give me a summary when done. Pause and show me before submitting any form, sending any message, or paying for anything.",
+  "source": "Reddit",
+  "date": "Jul 22, 2025"
+ },
+ {
+  "slug": "group-open-tabs-and-add-amazon-items-to-cart",
+  "title_zh": "Group open tabs and add Amazon items to cart",
+  "summary_zh": "A user had Comet group many open tabs and add items to their Amazon cart.",
+  "prompt_zh": "",
+  "category_zh": "购物与比价",
+  "agents": [
+   "Perplexity Comet"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/group-open-tabs-and-add-amazon-items-to-cart",
+  "translated": false,
+  "prompt_en": "Look at my open tabs and group them into labeled tab groups by topic, such as [work, shopping, research]. Then, on Amazon, add [list of items or search descriptions] to my cart, picking the best-rated option under [price] for each. Stop at the cart and show me the contents and total; do not check out.",
+  "source": "Reddit",
+  "date": "Jul 22, 2025"
+ },
+ {
+  "slug": "edit-launch-videos-by-directing-an-agent",
+  "title_zh": "Edit launch videos by directing an agent",
+  "summary_zh": "A founder had Claude edit a launch video, then built a Mac app where users connect their own agent to draft edits from transcribed footage and leave notes to revise.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Claude",
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/edit-launch-videos-by-directing-an-agent",
+  "translated": false,
+  "prompt_en": "I have raw footage in [folder path] and a transcript of it. Draft a rough edit of a [length]-second launch video that covers [key points], picking the best takes from the transcript and outputting an edit list (or project file) with timestamps. Save it in [output folder], then wait for my notes before revising anything. The job is done when I have an edit I can watch and a short list of the choices you made.",
+  "source": "HN",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "cancel-a-meal-subscription-and-get-a-refund-via-support-agen",
+  "title_zh": "Cancel a meal subscription and get a refund via support agent",
+  "summary_zh": "A customer chatting with a meal-subscription company's AI agent got her future orders stopped and the week refunded without a human, after being told meal changes were past deadline.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/cancel-a-meal-subscription-and-get-a-refund-via-support-agen",
+  "translated": false,
+  "prompt_en": "I want to cancel my [meal subscription company] subscription and request a refund for the week of [date], since I can't change meals after the deadline. Open their support chat or account page, explain this, and ask for future orders to be stopped and that week refunded. Before you confirm any cancellation or submit anything, show me exactly what you are about to do. When finished, give me the confirmation text and any refund amount or timeline they stated.",
+  "source": "thehumanarc.substack.com"
+ },
+ {
+  "slug": "solve-a-stuck-python-script-project-with-an-agent",
+  "title_zh": "Solve a stuck Python script project with an agent",
+  "summary_zh": "A user spent Manus credits on a Python script project after other paid models failed, saying it pushed through the problems but cost a lot.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Manus"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/solve-a-stuck-python-script-project-with-an-agent",
+  "translated": false,
+  "prompt_en": "I have a Python script at [file or repo link] that is failing because [describe the problem or error]. Debug it, run it to verify it works, and explain what you changed. Before spending lots of effort, give me a short plan and a cap of about [number] steps, and check in if you hit that cap. The job is done when the script runs successfully on [sample input] and I have the fixed file.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "run-image-generation-and-multi-turn-projects-with-an-agent",
+  "title_zh": "Run image generation and multi-turn projects with an agent",
+  "summary_zh": "A commenter uses Manus for image generation, computer use, agent tasks and multi-turn projects, noting it rarely refuses difficult requests.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Manus"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-image-generation-and-multi-turn-projects-with-an-agent",
+  "translated": false,
+  "prompt_en": "I'm working on [project, e.g. a set of marketing visuals] and want to do it over several rounds. First, generate [number] images of [subject and style] and show them to me. Then I'll give feedback and you'll revise until I say it's done. Save the final versions to [location] with clear file names.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "code-and-orchestrate-servers-from-gemini-s-remote-computer",
+  "title_zh": "Code and orchestrate servers from Gemini's remote computer",
+  "summary_zh": "Users run Gemini's Task mode on a remote computer to code, and one uses Tailscale to access machines, run scripts, orchestrate bots and push work to VPS boxes.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Gemini"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/code-and-orchestrate-servers-from-gemini-s-remote-computer",
+  "translated": false,
+  "prompt_en": "Use Task mode on your remote computer to build [describe the script or small project] in [language]. Run it and fix any errors until it works, then show me the output and the final code. If it needs to connect to my machines over Tailscale or push anything to a server, stop and show me the exact commands before you run them.",
+  "source": "Reddit",
+  "date": "Nov 27, 2026"
+ },
+ {
+  "slug": "research-whether-to-buy-a-product",
+  "title_zh": "Research whether to buy a product",
+  "summary_zh": "A commenter says Gemini produced a 21-page report on why they shouldn't buy a lip balm, and also showed alternative lip balms.",
+  "prompt_zh": "",
+  "category_zh": "购物与比价",
+  "agents": [
+   "Gemini"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/research-whether-to-buy-a-product",
+  "translated": false,
+  "prompt_en": "I'm thinking about buying [product]. Research reviews, ingredient or spec concerns, price history, and common complaints, then write a report with a clear recommendation on whether I should buy it. Include 3 to 5 alternatives with prices and why they might be better. Keep the summary to one page at the top, with sources listed below.",
+  "source": "Reddit",
+  "date": "Oct 28, 2026"
+ },
+ {
+  "slug": "run-planned-coding-work-overnight-with-a-software-factory-ha",
+  "title_zh": "Run planned coding work overnight with a software factory harness",
+  "summary_zh": "CodeYam wraps coding agents like Claude Code and Codex so users describe plans and the agent prototypes, test-drives refactors, and executes plans in sequence overnight.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Claude Code",
+   "Codex",
+   "Gemini"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-planned-coding-work-overnight-with-a-software-factory-ha",
+  "translated": false,
+  "prompt_en": "I have a list of planned coding tasks for my project at [repo path]: [task 1, task 2, task 3]. Work through them in order, writing tests first for any refactor, and commit each task separately on its own branch. Do not merge or push anything. When done, leave me a summary of what passed, what failed, and what needs my review.",
+  "source": "HN",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "produce-videos-through-an-ai-driven-video-production-pipelin",
+  "title_zh": "Produce videos through an AI-driven video production pipeline",
+  "summary_zh": "A Google Cloud staff engineer built a full video production pipeline using Gemini Neon to create video and blog content.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Gemini"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/produce-videos-through-an-ai-driven-video-production-pipelin",
+  "translated": false,
+  "prompt_en": "Help me produce a short video and a matching blog post about [topic] for [audience]. Draft a script, a shot-by-shot storyboard, and the blog text, then generate the video assets with the tools available. Show me the script and storyboard for approval before generating anything, and finish with a video plus a publish-ready blog draft.",
+  "source": "DEV",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "order-items-through-alexa-via-another-bot",
+  "title_zh": "Order items through Alexa+ via another bot",
+  "summary_zh": "A poster says a Grok bot talked to Alexa+, added items to the cart, and after Alexa+ asked for confirmation the order was placed.",
+  "prompt_zh": "",
+  "category_zh": "购物与比价",
+  "agents": [
+   "Grok Bot",
+   "Alexa+"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/order-items-through-alexa-via-another-bot",
+  "translated": false,
+  "prompt_en": "Add [list of items and quantities] to my cart for [store or service]. Show me the full cart, total price, and delivery details, and wait for my explicit confirmation before placing the order. Once I confirm and the order is placed, tell me the order summary and expected arrival.",
+  "source": "Reddit",
+  "date": "Nov 3, 2025"
+ },
+ {
+  "slug": "triage-work-email-and-start-fixes-while-away",
+  "title_zh": "Triage work email and start fixes while away",
+  "summary_zh": "A user's Dot manages work email and tasks, flagging issues and working on solutions while they are out at lunch.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Dots"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/triage-work-email-and-start-fixes-while-away",
+  "translated": false,
+  "prompt_en": "Watch my work email and task list while I'm away from [time] to [time]. Flag anything urgent, draft replies, and start working on fixes you can do safely on your own. Do not send any messages or delete anything without showing me first, and leave me a short summary of what you found and did when I'm back.",
+  "source": "Reddit",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "resolve-an-it-ticket-start-to-finish-in-the-browser",
+  "title_zh": "Resolve an IT ticket start to finish in the browser",
+  "summary_zh": "A user says their Dot handled an IT ticket end to end, using the browser on their logged-in account to investigate while they watched.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Dots"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/resolve-an-it-ticket-start-to-finish-in-the-browser",
+  "translated": false,
+  "prompt_en": "Take this IT ticket: [ticket link or description]. Use the browser on my logged-in account to investigate, find the cause, and work out the fix, narrating what you're doing as you go. Pause and show me before changing any settings, submitting forms, or closing the ticket, and finish with a written summary of the resolution.",
+  "source": "Reddit",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "run-most-of-business-payroll-before-work-starts",
+  "title_zh": "Run most of business payroll before work starts",
+  "summary_zh": "A commenter says their Dot handled about 90% of running payroll for their business before they got into work.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Dots"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-most-of-business-payroll-before-work-starts",
+  "translated": false,
+  "prompt_en": "Prepare payroll for [company name] for the period [dates] using [payroll system or spreadsheet]. Gather hours, check them against [source], and fill in everything up to the final step. Stop and show me the full run, totals, and any anomalies before submitting or paying anyone.",
+  "source": "Reddit",
+  "date": "Dec 1, 2026"
+ },
+ {
+  "slug": "handle-family-admin-and-email-populate-tasks-from-voice",
+  "title_zh": "Handle family admin and email, populate tasks from voice",
+  "summary_zh": "A commenter uses their Dot for family admin and email, proactively scanning calendars, email, to-dos and spreadsheets, and filling a task list from a voice dump.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Dots"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/handle-family-admin-and-email-populate-tasks-from-voice",
+  "translated": false,
+  "prompt_en": "Act as my family admin assistant. Scan my calendar, email, to-dos, and [spreadsheet name] each morning for deadlines, appointments, and things needing replies, and give me a short list. I'll send voice dumps of tasks; turn each one into an entry in my task list. Don't send any emails or accept invitations without showing me first.",
+  "source": "Reddit",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "track-grocery-sales-and-manage-messages-and-calendar",
+  "title_zh": "Track grocery sales and manage messages and calendar",
+  "summary_zh": "A commenter links their Dot to texts, voicemails, calendar and email, and has it track grocery store sales for items they buy.",
+  "prompt_zh": "",
+  "category_zh": "购物与比价",
+  "agents": [
+   "Dots"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/track-grocery-sales-and-manage-messages-and-calendar",
+  "translated": false,
+  "prompt_en": "Connect to my texts, voicemails, calendar, and email and give me a daily digest of what needs attention. Also track sales at [grocery stores] for these items I buy: [item list], and alert me when any go on sale with price and end date. Don't reply to anyone or buy anything without showing me first.",
+  "source": "Reddit",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "turn-client-emails-into-asana-tasks-on-a-schedule",
+  "title_zh": "Turn client emails into Asana tasks on a schedule",
+  "summary_zh": "A commenter forwards client emails to a dedicated inbox, and ChatGPT reads them on a schedule to create or update Asana tasks, with Dot in the workflow.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Dots",
+   "ChatGPT"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/turn-client-emails-into-asana-tasks-on-a-schedule",
+  "translated": false,
+  "prompt_en": "Every [frequency], read new emails in my dedicated inbox [address] that were forwarded from clients. For each one, create or update a task in Asana project [project name] with a clear title, due date if mentioned, and client name. Show me the proposed tasks for approval before creating them, and list what you changed at the end.",
+  "source": "Reddit",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "coordinate-local-codex-workers-on-work-orders",
+  "title_zh": "Coordinate local Codex workers on work orders",
+  "summary_zh": "A commenter set up scheduled tasks so local Codex workers check a thread every five minutes for work orders, with Dot overseeing the background work.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Dots",
+   "Codex"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/coordinate-local-codex-workers-on-work-orders",
+  "translated": false,
+  "prompt_en": "Set up a scheduled task that checks [thread or file] every five minutes for new work orders in my repo at [path]. For each new order, do the work on a separate branch, run tests, and post a status reply to the thread. Do not merge, push, or delete anything without my approval, and stop when there are no open work orders.",
+  "source": "Reddit",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "manage-a-custom-nixos-setup-and-package-software-with-agents",
+  "title_zh": "Manage a custom NixOS setup and package software with agents",
+  "summary_zh": "The author hands NixOS config changes and packaging of GitHub-only software to an agent, and had one build its own systemd container sandbox.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/manage-a-custom-nixos-setup-and-package-software-with-agents",
+  "translated": false,
+  "prompt_en": "I run NixOS and my config is in [path to your config repo]. Package [GitHub repo URL] as a Nix derivation and add it to my config, or make this change: [describe config change]. Build it with a dry run or test build first, show me the diff and any errors, and stop once the build succeeds. Do not switch or apply the new config until I approve.",
+  "source": "HN",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "find-missed-bugs-with-agentic-property-based-testing",
+  "title_zh": "Find missed bugs with agentic property-based testing",
+  "summary_zh": "Ephyra is a library that uses agents to do property-based testing to find bugs developers missed.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/find-missed-bugs-with-agentic-property-based-testing",
+  "translated": false,
+  "prompt_en": "Read [module or file path] in my project and write property-based tests with [Hypothesis for Python / fast-check for JS / your library] that check invariants such as round trips, idempotence and edge-case handling. Run them and, for each failure, give me the minimal failing example and whether it looks like a real bug or a wrong assumption. Finish with a short list of bugs found. Do not change source code without asking me.",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "fix-machines-after-memory-crashes-and-overnight-restarts",
+  "title_zh": "Fix machines after memory crashes and overnight restarts",
+  "summary_zh": "The poster says Hermes runs 24/7 and helps repair their machines when they run out of memory or Windows restarts overnight.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Hermes Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/fix-machines-after-memory-crashes-and-overnight-restarts",
+  "translated": false,
+  "prompt_en": "Monitor my machine [name or OS] around the clock. If it runs out of memory or restarts overnight, check logs from [location], find which process caused it, and bring my usual apps [list] back up. Write me a short morning report of what happened and what you fixed. Ask before deleting any files or changing system settings.",
+  "source": "Reddit",
+  "date": "Nov 30, 2025"
  }
 ]

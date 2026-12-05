@@ -31604,5 +31604,227 @@
   "prompt_en": "Monitor my machine [name or OS] around the clock. If it runs out of memory or restarts overnight, check logs from [location], find which process caused it, and bring my usual apps [list] back up. Write me a short morning report of what happened and what you fixed. Ask before deleting any files or changing system settings.",
   "source": "Reddit",
   "date": "Nov 30, 2025"
+ },
+ {
+  "slug": "build-an-engineering-physics-engine-with-coding-agents",
+  "title_zh": "Build an engineering physics engine with coding agents",
+  "summary_zh": "A hardware engineer built a physics engine solo using coding agents that formulate symbolic equations for a deterministic solver, across 1,000+ sessions and a rebuild from 89 to 15 steps.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-an-engineering-physics-engine-with-coding-agents",
+  "translated": false,
+  "prompt_en": "I'm building a [engineering domain, e.g. thermal or circuit] simulation tool in this repo. Have the agent write each physical model as symbolic equations that feed a deterministic solver, add tests that check results against [known analytical cases or reference data], and explain any model assumptions. Work one small step at a time and stop when the first [simple system] solves and passes its tests, then show me the plan for the next step.",
+  "date": "Dec 4, 2026"
+ },
+ {
+  "slug": "run-inbox-follow-ups-and-book-discovery-calls-unsupervised",
+  "title_zh": "Run inbox follow-ups and book discovery calls unsupervised",
+  "summary_zh": "A business owner left an agent to monitor the inbox, send follow-ups and book calls over a weekend; it sent 47 emails and booked 11 meetings, but three were unqualified leads and it cancelled a client's call.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Make"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-inbox-follow-ups-and-book-discovery-calls-unsupervised",
+  "translated": false,
+  "prompt_en": "Set up an assistant that monitors my [Gmail or Outlook] inbox for replies from [leads or prospects], drafts follow-ups, and proposes times from my calendar for discovery calls. Only book calls with leads who meet these criteria: [qualification rules], and never cancel or move an existing meeting. Before sending any email or booking any call, pause and show me the draft or booking for approval, and send me a summary of everything it did at the end of [each day].",
+  "source": "misterjohn.substack.com"
+ },
+ {
+  "slug": "build-a-web-app-version-of-a-project-with-replit-agent",
+  "title_zh": "Build a web app version of a project with Replit Agent",
+  "summary_zh": "The poster built a web-app version of their project with Replit Agent and notes a native app needs Replit combined with Expo.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Replit Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-web-app-version-of-a-project-with-replit-agent",
+  "translated": false,
+  "prompt_en": "Build a web app version of my project: [describe what it does and who uses it]. Include [3 to 5 core features], a clean responsive layout, and sample data so I can try it right away. Stop when it runs in the preview and the core features work, then tell me what would be needed to turn it into a native mobile app with Expo.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "hand-household-admin-to-personal-agents",
+  "title_zh": "Hand household admin to personal agents",
+  "summary_zh": "A parent used agents to add school calendar closures from an email PDF to Google Calendar and invite her husband, plus find vendors, email, follow up and track birthday RSVPs.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Grok Bot",
+   "Meta Muse"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/hand-household-admin-to-personal-agents",
+  "translated": false,
+  "prompt_en": "I'm handing you some household admin. First, read the attached [school email or PDF], add every closure or no-school date to my Google Calendar, and invite [partner's email] to each event. Then find [number] vendors for [job, e.g. birthday party entertainer] near [city], email them for availability and quotes, and keep a running list of replies and RSVPs for [event]. Before you send any email or invite, show me the draft and recipients and wait for my OK. You're done when the calendar is updated and I have a summary of vendor responses.",
+  "source": "molliemueller.com"
+ },
+ {
+  "slug": "knock-out-repetitive-ticket-edits-with-copilot",
+  "title_zh": "Knock out repetitive ticket edits with Copilot",
+  "summary_zh": "A developer used Copilot to finish two simple tickets full of small repetitive edits in 20 minutes, versus about a day by hand.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "GitHub Copilot"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/knock-out-repetitive-ticket-edits-with-copilot",
+  "translated": false,
+  "prompt_en": "I have a ticket full of small repetitive edits: [paste ticket description]. Find every place in this repo that needs the change, apply it consistently, and show me the diffs file by file. Follow the existing code style and don't change anything outside the ticket's scope. You're done when all occurrences are updated, [test command] passes, and you've listed anything you were unsure about.",
+  "source": "Reddit",
+  "date": "Nov 21, 2025"
+ },
+ {
+  "slug": "extract-pdf-data-from-emails-into-a-crm-and-draft-replies",
+  "title_zh": "Extract PDF data from emails into a CRM and draft replies",
+  "summary_zh": "An n8n workflow triages incoming emails with PDFs, extracts structured data into a Google Sheets CRM, and drafts a ready-to-send reply.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "n8n"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/extract-pdf-data-from-emails-into-a-crm-and-draft-replies",
+  "translated": false,
+  "prompt_en": "Build a workflow that triggers on new emails in [Gmail/Outlook account] that have PDF attachments. Extract [fields, e.g. sender, invoice number, amount, due date] from each PDF into a row in my Google Sheet [sheet name], then draft a reply saved as a draft that acknowledges receipt and mentions the key details. It's done when a test email produces a new row and a draft; never send automatically.",
+  "source": "Reddit",
+  "date": "Jul 1, 2025"
+ },
+ {
+  "slug": "classify-and-handle-email-across-six-accounts",
+  "title_zh": "Classify and handle email across six accounts",
+  "summary_zh": "An n8n email management agent classifies incoming messages and uses tool calls across six email accounts.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "n8n"
+  ],
+  "accounts": 3,
+  "url": "https://agentusecases.ai/use-case/classify-and-handle-email-across-six-accounts",
+  "translated": false,
+  "prompt_en": "Build an n8n email agent that watches my [number] email accounts: [list accounts]. For each new message, classify it as [categories, e.g. urgent, needs reply, newsletter, receipt, spam], apply the matching label or folder, and add a one-line summary to a daily digest sent to me at [time]. Don't delete or send anything without my approval, and test on [number] recent emails before turning it on.",
+  "source": "Reddit",
+  "date": "May 1, 2025"
+ },
+ {
+  "slug": "route-emails-to-four-specialized-agents",
+  "title_zh": "Route emails to four specialized agents",
+  "summary_zh": "The poster split email automation into four specialized n8n agents, with routing to dedicated subflows and reply drafting.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "n8n"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/route-emails-to-four-specialized-agents",
+  "translated": false,
+  "prompt_en": "Design an n8n email system with a router agent that classifies incoming mail from [email account] and passes it to specialized sub-agents for [category 1, e.g. sales], [category 2, e.g. support], [category 3, e.g. scheduling], and [category 4, e.g. everything else]. Each sub-agent should draft a reply saved as a draft, following [guidelines for each]. Don't send anything automatically, and test with one sample email per category.",
+  "source": "Reddit",
+  "date": "Jun 1, 2025"
+ },
+ {
+  "slug": "reply-to-project-status-emails-automatically",
+  "title_zh": "Reply to project status emails automatically",
+  "summary_zh": "An n8n AI agent connected to Pinecone classifies project status emails and replies with the correct status.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "n8n"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/reply-to-project-status-emails-automatically",
+  "translated": false,
+  "prompt_en": "Build an n8n AI agent that reads incoming project status emails sent to [email account], looks up the current status in a Pinecone index built from [source, e.g. project docs or tracker export], and replies with the right status and next step. Before it sends anything live, show me the reply for [number] test emails and ask me to approve switching to auto-send. Include a fallback that forwards unclear emails to me.",
+  "source": "Reddit",
+  "date": "Nov 1, 2024"
+ },
+ {
+  "slug": "answer-customer-emails-from-a-company-knowledge-base",
+  "title_zh": "Answer customer emails from a company knowledge base",
+  "summary_zh": "An n8n agent pulls company info from a vector database to generate replies to customer emails.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "n8n"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/answer-customer-emails-from-a-company-knowledge-base",
+  "translated": false,
+  "prompt_en": "Build an n8n workflow that takes incoming customer emails to [support address], searches a vector database built from our [help docs/FAQ/policies] for relevant info, and drafts a reply that cites that info. Save replies as drafts for human review rather than sending, and escalate anything the knowledge base doesn't cover to [person or channel]. Test it on [number] past customer emails.",
+  "source": "Reddit",
+  "date": "Apr 1, 2025"
+ },
+ {
+  "slug": "automate-marketing-content-uploads-to-clickup-and-dropbox",
+  "title_zh": "Automate marketing content uploads to ClickUp and Dropbox",
+  "summary_zh": "A team uses Make.com to handle the upload of marketing content into ClickUp and Dropbox instead of transferring files manually.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Make"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/automate-marketing-content-uploads-to-clickup-and-dropbox",
+  "translated": false,
+  "prompt_en": "Build a Make scenario that watches [folder or form where marketing files land, e.g. a Google Drive folder] for new files. For each new file, upload it to my Dropbox folder [Dropbox path] and create a task in my ClickUp list [list name] with the file name, a link to the Dropbox copy, and the assignee [name]. Run it once on a test file and show me the result before I switch the schedule on.",
+  "source": "Reddit",
+  "date": "Aug 4, 2026"
+ },
+ {
+  "slug": "find-linkedin-prospects-for-waitlist-outreach",
+  "title_zh": "Find LinkedIn prospects for waitlist outreach",
+  "summary_zh": "The poster used Make.com and n8n to identify relevant LinkedIn prospects by keyword, then messaged hundreds for feedback and waitlist signups.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Make",
+   "n8n"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/find-linkedin-prospects-for-waitlist-outreach",
+  "translated": false,
+  "prompt_en": "Build an n8n workflow that finds LinkedIn prospects matching these keywords: [keywords, job titles, industries]. Collect each person's name, title, company, and profile URL into a Google Sheet, and draft a short message asking for feedback on [my product] and inviting them to join the waitlist at [link]. Pause and show me the list and the drafts before any message is sent. The job is done when the sheet holds [number] qualified prospects with a draft for each.",
+  "source": "Reddit",
+  "date": "Jul 24, 2025"
+ },
+ {
+  "slug": "build-branching-content-automation-in-make",
+  "title_zh": "Build branching content automation in Make",
+  "summary_zh": "A commenter built a complex content automation in Make.com that listens to lower-level AIs and branches in different directions, with two linked schedules, though the build was frustrating.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Make"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-branching-content-automation-in-make",
+  "translated": false,
+  "prompt_en": "Help me design a Make scenario for [content goal, e.g. turning one idea into posts for several channels]. It should take input from [source, e.g. an AI module or sheet], branch by [condition, e.g. content type or channel], and run on two linked schedules: [schedule 1] and [schedule 2]. Walk me through the modules one at a time, then test each branch with sample data. It is finished when every branch produces output in [destination].",
+  "source": "Reddit",
+  "date": "May 1, 2026"
+ },
+ {
+  "slug": "summarize-calendars-and-run-recurring-tasks-with-lindy",
+  "title_zh": "Summarize calendars and run recurring tasks with Lindy",
+  "summary_zh": "A commenter says Lindy reliably handled calendar summaries with auto-retries and ran a 30-day recurring task for two months straight.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Lindy"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/summarize-calendars-and-run-recurring-tasks-with-lindy",
+  "translated": false,
+  "prompt_en": "Set up a Lindy agent that checks my calendar every [weekday morning at time] and sends me a summary of the day's meetings. Include [time, attendees, prep notes needed] and flag any conflicts. Also create a recurring task that runs [daily/weekly] for 30 days to [describe the task], and retry automatically if a run fails. Show me a test summary first, and confirm with me before it sends anything to anyone else.",
+  "source": "Reddit",
+  "date": "Nov 1, 2026"
  }
 ]

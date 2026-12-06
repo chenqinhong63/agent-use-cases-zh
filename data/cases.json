@@ -31826,5 +31826,147 @@
   "prompt_en": "Set up a Lindy agent that checks my calendar every [weekday morning at time] and sends me a summary of the day's meetings. Include [time, attendees, prep notes needed] and flag any conflicts. Also create a recurring task that runs [daily/weekly] for 30 days to [describe the task], and retry automatically if a run fails. Show me a test summary first, and confirm with me before it sends anything to anyone else.",
   "source": "Reddit",
   "date": "Nov 1, 2026"
+ },
+ {
+  "slug": "let-claude-ai-edit-a-local-codebase-via-mcp-bridge",
+  "title_zh": "Let Claude.ai edit a local codebase via MCP bridge",
+  "summary_zh": "A developer built a zero-knowledge MCP bridge so Claude.ai in the browser can safely edit their local codebase, avoiding copy-paste workflow overhead.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/let-claude-ai-edit-a-local-codebase-via-mcp-bridge",
+  "translated": false,
+  "prompt_en": "Open my project at [path to local repo] and help me with this change: [describe the feature or bug]. Read the relevant files first, make the edits directly, and run [test or build command] to check them. Stop when the tests pass and give me a short summary of every file you changed; ask me before deleting any file or installing new dependencies.",
+  "source": "DEV",
+  "date": "Dec 4, 2026"
+ },
+ {
+  "slug": "run-project-work-through-hermes-agent-with-mcp-connectors",
+  "title_zh": "Run project work through Hermes agent with MCP connectors",
+  "summary_zh": "A user runs Hermes with MCP connectors on a dedicated box for project work, including fitting and weight painting a tailoring agent in Blender, with tips on screenshots to verify results.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Hermes Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-project-work-through-hermes-agent-with-mcp-connectors",
+  "translated": false,
+  "prompt_en": "Using the MCP connectors I've set up on this machine, help me with [project task, e.g. fitting and weight painting a character rig in Blender]. After each major step, take a screenshot of the result and check it against [what correct looks like, e.g. no mesh stretching when the arm is raised]. Keep going until the check passes, then give me a short summary of what you changed and where the files are saved. Don't delete or overwrite any original files without showing me first.",
+  "source": "HN",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "run-business-finances-and-renewals-through-claude-via-mcp",
+  "title_zh": "Run business finances and renewals through Claude via MCP",
+  "summary_zh": "A business owner has Claude, connected through MCP, handle financial operations including renewals on a spending-capped card, and found bookkeeping a positive surprise.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-business-finances-and-renewals-through-claude-via-mcp",
+  "translated": false,
+  "prompt_en": "Using the accounting and payment tools I've connected through MCP, go through my business finances for [month or quarter]. Categorize uncategorized transactions in [bookkeeping tool], list upcoming renewals for [subscriptions, domains, or licenses] with dates and amounts, and flag anything that looks unusual. Before paying any renewal or changing any record, stop and show me exactly what you plan to do, and only use the spending-capped card of [card name or limit]. You're done when I have a clean summary of categorized spending and a renewal calendar.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "migrate-team-chat-channels-from-matrix-to-zulip",
+  "title_zh": "Migrate team chat channels from Matrix to Zulip",
+  "summary_zh": "The author gave an AI access to their Matrix keys and it moved most channels to Zulip, grouping messages by topic.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/migrate-team-chat-channels-from-matrix-to-zulip",
+  "translated": false,
+  "prompt_en": "I want to migrate my team's chat from [Matrix server or homeserver] to [Zulip organization URL]. Start by listing my Matrix rooms and showing me a plan for which rooms map to which Zulip channels and how messages will be grouped into topics. Once I approve the plan, migrate the rooms I chose and finish with a summary of what moved, what was skipped, and anything that needs manual cleanup. Pause and show me before posting anything into Zulip or deleting anything in Matrix.",
+  "source": "HN",
+  "date": "Nov 19, 2026"
+ },
+ {
+  "slug": "file-a-small-claims-lawsuit-with-an-ai-agent",
+  "title_zh": "File a small-claims lawsuit with an AI agent",
+  "summary_zh": "A user asked the Muse agent to file a small-claims suit and the Palm Beach County clerk issued a summons two days later; the report is unverified.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Meta Muse"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/file-a-small-claims-lawsuit-with-an-ai-agent",
+  "translated": false,
+  "prompt_en": "I want to file a small-claims case in [county, state] against [person or business] for about [amount] over [short description of the dispute]. Find the court's current filing rules, fees, and required forms, then fill out the forms using the details I give you. Stop and show me the completed paperwork, the fee, and the filing method before you submit, pay, or send anything. Finish by telling me what happens next and what dates I need to track.",
+  "source": "allthingsmuse.com"
+ },
+ {
+  "slug": "find-best-real-time-and-open-box-prices-while-shopping",
+  "title_zh": "Find best real-time and open-box prices while shopping",
+  "summary_zh": "The poster compared Gemini 2.5 Pro, ChatGPT Agent Mode and Comet on a price-finding prompt; Comet reportedly found real-time and open-box prices the others missed.",
+  "prompt_zh": "",
+  "category_zh": "购物与比价",
+  "agents": [
+   "Perplexity Comet",
+   "Gemini",
+   "ChatGPT Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/find-best-real-time-and-open-box-prices-while-shopping",
+  "translated": false,
+  "prompt_en": "I want to buy [product name and model]. Search major retailers, marketplaces, and open-box or refurbished listings to find the lowest current price in [my location or country], including shipping, tax, and return policy. Give me a short ranked table of the top [number] options with price, condition, seller, and link, and flag any price that looks unreliable. Don't add anything to a cart or make a purchase.",
+  "source": "Reddit",
+  "date": "Jul 3, 2025"
+ },
+ {
+  "slug": "prepare-green-card-forms-with-an-ai-service-instead-of-a-law",
+  "title_zh": "Prepare green card forms with an AI service instead of a lawyer",
+  "summary_zh": "A commenter says an AI-based service fills out marriage green card forms clearly and guides users step by step through gathering evidence, at lower cost than a lawyer.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/prepare-green-card-forms-with-an-ai-service-instead-of-a-law",
+  "translated": false,
+  "prompt_en": "I'm preparing marriage-based green card forms myself and want step-by-step guidance. Based on my situation ([petitioner status, where the spouse lives, how long we've been married]), list the forms I need, then guide me through each one by asking for my answers and explaining unclear questions. Finish with a checklist of evidence of our real marriage to gather, such as [joint lease, shared accounts, photos], and tell me where to double-check against official USCIS instructions.",
+  "source": "Reddit",
+  "date": "Mar 1, 2025"
+ },
+ {
+  "slug": "research-stocks-and-rebalance-portfolios-with-agents",
+  "title_zh": "Research stocks and rebalance portfolios with agents",
+  "summary_zh": "Author uses Perplexity Pro and FinChat for stock research, plus agents that rebalance weekly when tech ETF exceeds 40% and watch RSI on a watchlist.",
+  "prompt_zh": "",
+  "category_zh": "金钱账单与权益",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/research-stocks-and-rebalance-portfolios-with-agents",
+  "translated": false,
+  "prompt_en": "Research [stocks or ETFs] for me and summarize valuation, recent news, risks and how each fits a portfolio of [describe holdings]. Then check my portfolio [paste holdings and weights] against these rules: rebalance if [asset, e.g. tech ETF] exceeds [40]% and flag any watchlist ticker with RSI above [70] or below [30]. Give me a list of suggested trades with amounts, but do not execute anything; I'll decide.",
+  "source": "financewealthtools.com"
+ },
+ {
+  "slug": "handle-inbox-and-calendar-work-through-one-mcp",
+  "title_zh": "Handle inbox and calendar work through one MCP",
+  "summary_zh": "Poster connected Claude Code to their inbox and calendar via a single MCP server so it does the work rather than just drafting.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/handle-inbox-and-calendar-work-through-one-mcp",
+  "translated": false,
+  "prompt_en": "Using the connected inbox and calendar MCP server, go through my unread email from the last [number] days and sort it into reply needed, FYI, and ignorable. For the reply-needed ones, write drafts and propose calendar times from my free slots. Pause and show me every draft and invite before sending or creating anything.",
+  "source": "Reddit"
  }
 ]

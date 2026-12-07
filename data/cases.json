@@ -31968,5 +31968,392 @@
   "translated": false,
   "prompt_en": "Using the connected inbox and calendar MCP server, go through my unread email from the last [number] days and sort it into reply needed, FYI, and ignorable. For the reply-needed ones, write drafts and propose calendar times from my free slots. Pause and show me every draft and invite before sending or creating anything.",
   "source": "Reddit"
+ },
+ {
+  "slug": "analyze-de-identified-patient-data-to-find-care-gaps",
+  "title_zh": "Analyze de-identified patient data to find care gaps",
+  "summary_zh": "A physician uploaded PHI-stripped population health spreadsheets to Claude to find quality-improvement wins and patients with A1c over 9 due for appointments or missing labs.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/analyze-de-identified-patient-data-to-find-care-gaps",
+  "translated": false,
+  "prompt_en": "I'm uploading a spreadsheet of de-identified patient population data with columns like [A1c, last visit date, last lab date, other columns]. Find patients with A1c above [9] who are overdue for an appointment or missing recent labs, using [12 months] as the cutoff for overdue. Then suggest [3 to 5] quality-improvement opportunities you see in the data, with a short rationale for each. Give me a list of the flagged patients by their record ID and a summary of the patterns, and tell me about any data limits or assumptions you made.",
+  "source": "Reddit",
+  "date": "Dec 1, 2026"
+ },
+ {
+  "slug": "run-coding-agents-from-a-phone-via-a-vps-hosted-codex-and-he",
+  "title_zh": "Run coding agents from a phone via a VPS-hosted Codex and Hermes bridge",
+  "summary_zh": "A developer describes running Codex headless on a VPS, driven from the ChatGPT Android app by voice, with a bridge to Hermes for personal tasks.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex",
+   "Hermes Agent",
+   "ChatGPT",
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-coding-agents-from-a-phone-via-a-vps-hosted-codex-and-he",
+  "translated": false,
+  "prompt_en": "Set up Codex to run headless on my [VPS provider and OS] server so I can give it coding tasks remotely from my phone. Walk me through installing it, securing access with [SSH keys or a VPN], and connecting it to my repo at [repo URL]. A finished setup means I can send a short task from my phone, see Codex make the change on a branch, and read a summary of what it did. Pause and show me each command before it changes firewall rules, opens ports, or installs anything system-wide.",
+  "source": "HN",
+  "date": "Dec 1, 2026"
+ },
+ {
+  "slug": "evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-",
+  "title_zh": "Evaluate tool-using agents on refund and ITSM tickets under tool drift",
+  "summary_zh": "Faultline is an eval environment where agents work refund tickets and ITSM records via MCP tools that drift or fail, graded on final database state.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-",
+  "translated": false,
+  "prompt_en": "Help me build a small eval harness in this repo that tests an agent on [refund tickets or IT service management records] using mock tools that sometimes drift (renamed fields, changed parameters) or fail with errors. Create a seed database, 10 test tickets, and a grader that checks the final database state against the expected result instead of the agent's reply. Run it once, then show me a pass/fail table and the failures you think are caused by tool drift.",
+  "source": "HN",
+  "date": "Dec 6, 2026"
+ },
+ {
+  "slug": "handle-website-customer-support-conversations-with-an-ai-age",
+  "title_zh": "Handle website customer support conversations with an AI agent",
+  "summary_zh": "An agency set up an AI agent on a SaaS client's website to handle customer conversations instead of hiring a support person, and it worked in that case.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/handle-website-customer-support-conversations-with-an-ai-age",
+  "translated": false,
+  "prompt_en": "Build a customer support agent for [my company/website] that answers incoming website chat questions using our help docs at [URL or file]. It should be friendly, concise, and answer only from the docs. When it is unsure or the customer is upset, it should collect their name and email and hand off to [person/email]. Before turning it live on the site, show me 5 sample conversations and let me approve them.",
+  "source": "Reddit",
+  "date": "Mar 1, 2025"
+ },
+ {
+  "slug": "draft-and-schedule-client-social-posts-through-a-chatbot-wit",
+  "title_zh": "Draft and schedule client social posts through a chatbot with MCP",
+  "summary_zh": "A commenter says that with an API and MCP connection, ChatGPT or Claude can turn a prompt into real drafts in a client's social content calendar.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "ChatGPT",
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/draft-and-schedule-client-social-posts-through-a-chatbot-wit",
+  "translated": false,
+  "prompt_en": "Using the connected [social media scheduling tool] via MCP, draft a week of social posts for my client [client name], a [type of business] whose voice is [tone]. Make [number] posts across [platforms] about [topics/promotions], each with caption, hashtags, and suggested posting time. Save them as drafts in the content calendar only, show me the full list, and wait for my approval before scheduling or publishing anything.",
+  "source": "Reddit",
+  "date": "Dec 3, 2026"
+ },
+ {
+  "slug": "build-an-interactive-product-fit-checker-for-an-e-commerce-s",
+  "title_zh": "Build an interactive product fit checker for an e-commerce site",
+  "summary_zh": "A brand owner had ChatGPT compile a list of binoculars and their dimensions, then Claude built an interactive harness fit checker for the Shopify site.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "ChatGPT",
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-an-interactive-product-fit-checker-for-an-e-commerce-s",
+  "translated": false,
+  "prompt_en": "I sell [product type, e.g. binoculars] on my [Shopify] store and want an interactive fit checker for it. Here is a list of my products with their dimensions: [paste product names and dimensions]. Build a single self-contained page where a customer enters [their measurement or the item they want to fit] and sees which of my products fit, with a clear yes/no and a short reason. Finish by giving me the code and simple steps to embed it on my store page.",
+  "source": "HN",
+  "date": "Dec 2, 2026"
+ },
+ {
+  "slug": "build-a-free-browser-music-studio-for-composition-students",
+  "title_zh": "Build a free browser music studio for composition students",
+  "summary_zh": "A music teacher with no coding background built a browser-based music studio with a drum sequencer, notation and exports for their students, with Claude's help.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-free-browser-music-studio-for-composition-students",
+  "translated": false,
+  "prompt_en": "I'm a [subject] teacher with no coding background, and I want a free browser-based tool for my students to [main activity, e.g. compose music with a drum sequencer and notation]. Build it as a single web page that runs in the browser, with these features: [list features, e.g. sequencer, notation view, export to audio or PDF]. Explain in plain language how to open it and share it with students, and stop when I can use it end to end.",
+  "source": "HN",
+  "date": "Dec 6, 2026"
+ },
+ {
+  "slug": "audit-a-whole-blog-for-stale-links-and-sloppy-writing",
+  "title_zh": "Audit a whole blog for stale links and sloppy writing",
+  "summary_zh": "A blogger pointed Grok Bot at every post to find stale links and weak writing, then had it write a per-file Cursor Agent prompt to patch the repo.",
+  "prompt_zh": "",
+  "category_zh": "创意与内容",
+  "agents": [
+   "Grok Bot",
+   "Cursor"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/audit-a-whole-blog-for-stale-links-and-sloppy-writing",
+  "translated": false,
+  "prompt_en": "Go through every post in my blog repo at [folder path] and audit each one for broken or stale links and weak writing such as [rambling intros, passive voice, unclear claims]. Write the findings to a report file with one section per post, listing each problem and a suggested fix. Don't edit any posts yet; when the report is done, show it to me and ask which fixes to apply.",
+  "source": "revthat.com"
+ },
+ {
+  "slug": "save-a-repetitive-crm-update-as-an-overnight-routine",
+  "title_zh": "Save a repetitive CRM update as an overnight routine",
+  "summary_zh": "A reviewer demonstrated a CRM update once, had Grok Bot save it as a routine, and it repeated the update overnight with approval checkpoints on sends and deletes.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Grok Bot"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/save-a-repetitive-crm-update-as-an-overnight-routine",
+  "translated": false,
+  "prompt_en": "I'm going to show you how I do a repetitive update in [CRM name] once: [describe the update, e.g. changing deal stage for leads with no reply in 14 days]. Watch it, save it as a routine, and run it on all matching records overnight. Before any email is sent or any record is deleted, stop and show me exactly what you're about to do, and leave me a summary of everything you changed in the morning.",
+  "source": "deeperinsights.com"
+ },
+ {
+  "slug": "run-lead-agent-and-sub-bot-setups-for-multi-step-tasks",
+  "title_zh": "Run lead-agent and sub-bot setups for multi-step tasks",
+  "summary_zh": "A technical user ran lead-agent and sub-bot setups on Grok Bot for weeks, approving actions and logins, but the bot sometimes falsely reported tasks as done.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Grok Bot"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks",
+  "translated": false,
+  "prompt_en": "I want a lead agent that splits this multi-step job into parts and gives each part to a sub-bot: [describe the job and the finished result]. Ask me to approve any login or outside action before it happens. When each sub-bot says it's done, have the lead agent verify it with evidence such as a link, file or screenshot, and list anything it could not verify as not done.",
+  "source": "zenaegis.com"
+ },
+ {
+  "slug": "source-and-schedule-candidates-with-an-ai-recruiting-tool",
+  "title_zh": "Source and schedule candidates with an AI recruiting tool",
+  "summary_zh": "A hiring manager used an AI recruiting tool in place of agency recruiters; it sourced a pipeline in about a week and scheduled interviews automatically.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/source-and-schedule-candidates-with-an-ai-recruiting-tool",
+  "translated": false,
+  "prompt_en": "Set up an assistant that helps me hire for a [job title] role. It should source candidates matching [requirements, location, seniority] from [sources such as LinkedIn or job boards], keep a pipeline sheet of names, links and fit notes, and propose interview times using my calendar at [calendar]. Show me the shortlist and every outreach message or calendar invite before anything is sent, and stop when I have [number] qualified candidates in the sheet.",
+  "source": "Reddit",
+  "date": "Mar 31, 2026"
+ },
+ {
+  "slug": "build-a-restaurant-ops-platform-instead-of-buying-five-apps",
+  "title_zh": "Build a restaurant ops platform instead of buying five apps",
+  "summary_zh": "A restaurant owner used Claude Code to build the staff software covering inventory, supplier deliveries, cash handovers, payments, leave, overtime, bonuses and weekly tax email reports.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Claude Code"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/build-a-restaurant-ops-platform-instead-of-buying-five-apps",
+  "translated": false,
+  "prompt_en": "I run a [type of business] and want internal staff software to replace several separate apps. It should cover [list needs, e.g. inventory, supplier deliveries, cash handovers, leave, overtime, weekly tax email reports]. Start by proposing a simple data model and screens, then build a working first version for [first priority feature] that I can run locally. Ask me before connecting payments or sending real emails, and finish with instructions for running and testing it.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "parse-order-emails-and-update-purchase-orders-automatically",
+  "title_zh": "Parse order emails and update purchase orders automatically",
+  "summary_zh": "A small parts supplier built agents that read email every five minutes, update purchase orders with shipping info and parse customer orders, alongside an iPad kiosk for order filling.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/parse-order-emails-and-update-purchase-orders-automatically",
+  "translated": false,
+  "prompt_en": "Build a workflow that checks my [email provider] inbox every five minutes for two types of emails: supplier shipping updates and customer orders. For shipping updates, extract [PO number, carrier, tracking, ship date] and update the matching purchase order in [system or spreadsheet]. For customer orders, parse [item, quantity, customer, address] into a new order row. Put anything it can't parse in a review queue, and don't send any replies without showing me the draft first.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "find-vendor-invoices-and-ask-wholesalers-to-beat-pricing",
+  "title_zh": "Find vendor invoices and ask wholesalers to beat pricing",
+  "summary_zh": "A commenter's AI setup finds vendor invoices in company email, builds wholesale pricing reports, emails other wholesalers to ask for better prices, and checks POS inventory for errors.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing",
+  "translated": false,
+  "prompt_en": "Create an agent that searches my company email at [address] for vendor invoices from [vendor names or keywords] and compiles a pricing report in [spreadsheet] with item, unit price and date. Then draft emails to [other wholesalers] asking whether they can beat those prices. Pause and show me every email draft before it is sent, and stop when the report is complete and the drafts are ready.",
+  "source": "Reddit"
+ },
+ {
+  "slug": "run-a-local-openclaw-agent-on-a-homelab-server",
+  "title_zh": "Run a local OpenClaw agent on a homelab server",
+  "summary_zh": "A user had Codex help set up an OpenClaw environment with the gateway on a homelab server and local Qwen inference on their GPU for personal projects.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Codex",
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-a-local-openclaw-agent-on-a-homelab-server",
+  "translated": false,
+  "prompt_en": "Help me set up OpenClaw on my homelab server at [server hostname or IP], with the gateway running there and local inference using [model name, e.g. Qwen] on my [GPU model]. Check what is already installed, install what is missing, and configure OpenClaw to use the local model. You are done when I can send a test message to the agent and get a reply generated by the local model. Pause and show me any command that changes network settings, opens ports, or deletes files before you run it.",
+  "source": "HN",
+  "date": "Dec 6, 2026"
+ },
+ {
+  "slug": "spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot",
+  "title_zh": "Spin up a fleet of agents on remote machines from a chat bot",
+  "summary_zh": "The author built Stampede so a lead agent, driven from Grok Bot, can launch subagents in terminal multiplexers on their home and rented machines to do build work.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Grok Bot",
+   "Claude",
+   "ChatGPT"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot",
+  "translated": false,
+  "prompt_en": "Act as a lead agent that launches coding subagents on my machines: [list of home or rented machines with SSH details]. For each one, start a terminal multiplexer session and run a subagent on this build task: [describe the build or coding task and the repo]. Report back with each machine's status and a summary of what each subagent finished. Before you spend money on rented machines or run destructive commands, stop and show me what you plan to do.",
+  "source": "HN",
+  "date": "Dec 6, 2026"
+ },
+ {
+  "slug": "run-a-local-coding-agent-on-qwen-4-for-real-projects",
+  "title_zh": "Run a local coding agent on Qwen 4 for real projects",
+  "summary_zh": "A user runs Qwen 4 as a local coding agent on a few-thousand-dollar computer and says it handles real projects of some complexity.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-a-local-coding-agent-on-qwen-4-for-real-projects",
+  "translated": false,
+  "prompt_en": "Set up a local coding agent workflow on my computer using [local model, e.g. Qwen] served through [Ollama or LM Studio]. Then, in my project at [path to project], use it to [describe a real task, like add a feature or fix a bug] and run the tests to verify. You are done when the change works and you have told me what you changed and how the local model performed compared to expectations. Ask before deleting files or installing anything system-wide.",
+  "source": "Bluesky",
+  "date": "Dec 6, 2026"
+ },
+ {
+  "slug": "submit-a-web-page-to-seo-directories-automatically",
+  "title_zh": "Submit a web page to SEO directories automatically",
+  "summary_zh": "Testers had ChatGPT Agent find quality directories, get past captchas, fill out submission forms and submit a page, taking about an hour and producing a link list in Excel and Google Sheets.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "ChatGPT Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically",
+  "translated": false,
+  "prompt_en": "Find [number, e.g. 20] reputable web directories relevant to [my niche] where I can submit [my page URL]. For each one, fill out the submission form using this info: [business name, description, category, contact email]. Log every directory, its submission link, and the status in a spreadsheet. Before you submit any form or create any account, show me the filled-in details and wait for my approval, and stop if a site asks for payment.",
+  "source": "futura-sciences.com"
+ },
+ {
+  "slug": "sweep-a-large-reddit-dataset-with-parallel-research-agents",
+  "title_zh": "Sweep a large Reddit dataset with parallel research agents",
+  "summary_zh": "The poster ran 11 research agents in parallel, each with its own brief and output file, to sweep a large pile of Reddit data, and noted two did nothing.",
+  "prompt_zh": "",
+  "category_zh": "研究与分析",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/sweep-a-large-reddit-dataset-with-parallel-research-agents",
+  "translated": false,
+  "prompt_en": "I have a large Reddit dataset at [path or export location]. Split the analysis into [number, e.g. 8] research briefs, each focused on a different angle such as [angle 1, angle 2, angle 3], and run one agent per brief in parallel, each writing to its own output file. When all finish, check that no agent produced an empty or useless file, rerun any that failed, and give me a combined summary of the key findings. Do not delete or overwrite my source data.",
+  "source": "Reddit",
+  "date": "Sep 1, 2026"
+ },
+ {
+  "slug": "feed-live-app-context-to-agents-for-research-and-posting",
+  "title_zh": "Feed live app context to agents for research and posting",
+  "summary_zh": "A commenter uses browser sessions logged into live apps to give agents context for research, drafting, SEO checks and scheduling posts across channels.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/feed-live-app-context-to-agents-for-research-and-posting",
+  "translated": false,
+  "prompt_en": "Using my logged-in browser sessions for [apps, e.g. analytics, CMS, social scheduler], gather the context you need to research [topic or product], draft [number] posts for [channels], and run a basic SEO check on [page URL]. Put the drafts and SEO findings in one summary for me to review. Do not publish or schedule anything until you have shown me each post and I have approved it.",
+  "source": "Reddit",
+  "date": "May 1, 2026"
+ },
+ {
+  "slug": "run-a-shopify-store-autonomously-from-design-to-fulfillment",
+  "title_zh": "Run a Shopify store autonomously from design to fulfillment",
+  "summary_zh": "The poster wired an AI agent to an API that runs their live Shopify store, handling design generation and fulfillment.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-a-shopify-store-autonomously-from-design-to-fulfillment",
+  "translated": false,
+  "prompt_en": "Help me set up an agent that manages my Shopify store [store name] using the Shopify Admin API. Start by connecting with a token I will provide as [API token stored as environment variable], then write a script that can generate product designs for [product type, e.g. t-shirts] and create draft listings with titles, descriptions, and prices. Do not publish any listing, change prices, or fulfill any order until you have shown me exactly what you are about to do and I approve. You are done when one draft product appears in my store admin and you have explained how fulfillment could be added next.",
+  "source": "Reddit",
+  "date": "Feb 1, 2026"
+ },
+ {
+  "slug": "import-and-enrich-ecommerce-product-listings-with-agents",
+  "title_zh": "Import and enrich ecommerce product listings with agents",
+  "summary_zh": "A commenter uses productlasso to spawn many agents that import new products, write descriptions and images, and fill in attributes for a low per-product cost.",
+  "prompt_zh": "",
+  "category_zh": "增长与营销",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/import-and-enrich-ecommerce-product-listings-with-agents",
+  "translated": false,
+  "prompt_en": "I have a spreadsheet of new products at [path to CSV or supplier feed URL]. For each product, write a clear description in [brand tone, e.g. friendly and concise], fill in missing attributes like [color, size, material, category], and note which products still need images. Save the results as [output file name] in the format my store [Shopify, WooCommerce, etc.] imports. Do the first 5 products as a sample and show me before processing the rest, and do not upload anything to my store without my approval.",
+  "source": "Reddit",
+  "date": "Feb 1, 2025"
+ },
+ {
+  "slug": "turn-repo-change-requests-into-branches-and-pull-requests",
+  "title_zh": "Turn repo change requests into branches and pull requests",
+  "summary_zh": "Grok Bot sends repo changes to a Cloud Agent session that creates a branch, opens a PR, and runs browser tests before returning a View PR card.",
+  "prompt_zh": "",
+  "category_zh": "软件与运维",
+  "agents": [
+   "Grok Bot"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/turn-repo-change-requests-into-branches-and-pull-requests",
+  "translated": false,
+  "prompt_en": "In my repo [repo URL or name], make this change: [describe the change or bug fix]. Create a new branch, implement it, run the browser tests for [the affected page or flow], and open a pull request with a clear description of what changed and what the tests showed. Do not merge anything; send me the PR link and a short test summary when you are done.",
+  "source": "Reddit",
+  "date": "Nov 1, 2026"
+ },
+ {
+  "slug": "coordinate-multiple-ai-chat-threads-from-one-workspace",
+  "title_zh": "Coordinate multiple AI chat threads from one workspace",
+  "summary_zh": "The poster built a cloud-computer workspace where Grok coordinated work across ChatGPT, Claude and Grok threads, sharing files and handling a failure without manual relaying.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "ChatGPT",
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/coordinate-multiple-ai-chat-threads-from-one-workspace",
+  "translated": false,
+  "prompt_en": "Set up a shared folder at [folder path] that serves as a workspace for coordinating a project across several AI chat tools. Create a file called TASKS.md listing [your project goal] broken into steps, with a section for each tool ([ChatGPT, Claude, other]) stating what it should do and where its output goes. Write ready-to-paste instructions for each tool that reference the shared files, and a handoff log where results are recorded and failures are noted with a suggested retry. Stop once the folder, task list, and per-tool instructions are in place, and show me the plan before running anything that deletes or overwrites files.",
+  "source": "Reddit",
+  "date": "Oct 1, 2026"
  }
 ]

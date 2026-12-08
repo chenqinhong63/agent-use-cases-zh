@@ -32355,5 +32355,116 @@
   "prompt_en": "Set up a shared folder at [folder path] that serves as a workspace for coordinating a project across several AI chat tools. Create a file called TASKS.md listing [your project goal] broken into steps, with a section for each tool ([ChatGPT, Claude, other]) stating what it should do and where its output goes. Write ready-to-paste instructions for each tool that reference the shared files, and a handoff log where results are recorded and failures are noted with a suggested retry. Stop once the folder, task list, and per-tool instructions are in place, and show me the plan before running anything that deletes or overwrites files.",
   "source": "Reddit",
   "date": "Oct 1, 2026"
+ },
+ {
+  "slug": "generate-weekly-obsidian-vault-reports-from-clips-and-git-di",
+  "title_zh": "Generate weekly Obsidian vault reports from clips and git diffs",
+  "summary_zh": "A home-run OpenClaw agent with DeepSeek reads an Obsidian vault, categorizes and summarizes clips, and analyzes git diffs; script-only cron jobs failed silently and moved to host crontab.",
+  "prompt_zh": "",
+  "category_zh": "研究与分析",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/generate-weekly-obsidian-vault-reports-from-clips-and-git-di",
+  "translated": false,
+  "prompt_en": "Every [Sunday evening], read my Obsidian vault at [vault path], sort the new clips from the past week into categories, and write a short summary of each. Also run git diff on [repo path] for the same week and summarize what changed. Save the result as one report note at [report folder]/[date].md, then message me on [Telegram] with a link to it. Schedule this with the host system crontab rather than an internal script-only job, and have it message me if a run fails so failures are never silent.",
+  "source": "stephanmiller.com"
+ },
+ {
+  "slug": "run-a-personal-ops-assistant-for-servers-email-and-notes",
+  "title_zh": "Run a personal ops assistant for servers, email and notes",
+  "summary_zh": "An OpenClaw agent checks servers every 6 hours, summarizes overnight email, logs daily, runs dev-branch tests and SSL checks via Telegram, and consolidates notes into memory.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "OpenClaw"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-a-personal-ops-assistant-for-servers-email-and-notes",
+  "translated": false,
+  "prompt_en": "Act as my personal ops assistant. Every 6 hours, check that [server names or URLs] are up and message me on [Telegram] only if something is wrong. Each morning, summarize my overnight email from [inbox], and each evening add a short entry to my daily log. Run tests on the [dev branch] of [repo] and check SSL expiry for [domains] weekly, then report results to me. Read-only on email: do not reply to, send, or delete anything without showing me first.",
+  "source": "dev.to"
+ },
+ {
+  "slug": "run-qa-tests-linkedin-replies-and-documentation-with-an-agen",
+  "title_zh": "Run QA tests, LinkedIn replies and documentation with an agent",
+  "summary_zh": "A Plus user used ChatGPT Agent to sanity-test product deployments, summarize LinkedIn messages with suggested replies, and write documentation with screenshots, but hit the monthly limit within hours.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "ChatGPT Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-qa-tests-linkedin-replies-and-documentation-with-an-agen",
+  "translated": false,
+  "prompt_en": "Open [staging or product URL], log in with the test account I'll provide when asked, and sanity-test [list of key flows, e.g. signup, checkout]. Report what worked and what broke with screenshots, then stop. Don't submit real payments or messages, and pause and show me anything you're about to send before doing it.",
+  "source": "Reddit",
+  "date": "Aug 16, 2025"
+ },
+ {
+  "slug": "find-nearby-hiking-trails-with-an-agent",
+  "title_zh": "Find nearby hiking trails with an agent",
+  "summary_zh": "A commenter used ChatGPT Agent to find nearby hiking trails and said it did great, working for about fifteen minutes on its own.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "ChatGPT Agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/find-nearby-hiking-trails-with-an-agent",
+  "translated": false,
+  "prompt_en": "Find hiking trails within [distance] of [my city or address] that are [difficulty level] and about [length or time]. For each of the top 5, give the name, distance from me, length, elevation gain, recent trail conditions, and a link to the source. Finish with a short ranked recommendation for [this weekend's weather or season].",
+  "source": "Reddit",
+  "date": "Jul 31, 2025"
+ },
+ {
+  "slug": "uninstall-creative-cloud-apps-with-an-agent-s-help",
+  "title_zh": "Uninstall Creative Cloud apps with an agent's help",
+  "summary_zh": "The author had an agent help remove several Adobe Creative Cloud apps from their machine, which Adobe makes hard to unwind.",
+  "prompt_zh": "",
+  "category_zh": "生活与家庭",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/uninstall-creative-cloud-apps-with-an-agent-s-help",
+  "translated": false,
+  "prompt_en": "I want to completely uninstall these Adobe Creative Cloud apps from my [Mac/Windows PC]: [list the apps, e.g. Photoshop, Illustrator, Creative Cloud desktop]. First, list every Adobe app, background service, and leftover file you find, and show me the list. Pause and wait for my approval before you delete or uninstall anything, then remove what I approve and finish by confirming nothing from Adobe is still running or installed.",
+  "source": "HN",
+  "date": "Dec 7, 2026"
+ },
+ {
+  "slug": "watch-jd-and-taobao-for-a-discounted-iphone-price",
+  "title_zh": "Watch JD and Taobao for a discounted iPhone price",
+  "summary_zh": "A reviewer had the Lingguang agent monitor JD and Taobao for an iPhone 17 Pro below 7500 yuan; it recalculated a price of about 7259 versus JD's 7999.",
+  "prompt_zh": "",
+  "category_zh": "购物与比价",
+  "agents": [
+   "Custom agent"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/watch-jd-and-taobao-for-a-discounted-iphone-price",
+  "translated": false,
+  "prompt_en": "Check JD.com and Taobao for [product and model, e.g. iPhone 17 Pro 256GB] and work out the real final price on each after coupons, subsidies, and discounts. Tell me whether either price is below [target price], and show the calculation for each. Do not add anything to a cart or buy anything, and finish with a comparison table of the two sellers with links.",
+  "source": "tmtpost.com",
+  "date": "Dec 5, 2026"
+ },
+ {
+  "slug": "run-two-businesses-workflows-from-telegram",
+  "title_zh": "Run two businesses' workflows from Telegram",
+  "summary_zh": "The poster ran eight workflows for two businesses via OpenClaw in Telegram, then rebuilt on Hermes after Anthropic's repricing raised costs.",
+  "prompt_zh": "",
+  "category_zh": "运营与效率",
+  "agents": [
+   "OpenClaw",
+   "Hermes Agent",
+   "Claude"
+  ],
+  "accounts": null,
+  "url": "https://agentusecases.ai/use-case/run-two-businesses-workflows-from-telegram",
+  "translated": false,
+  "prompt_en": "I run [business 1] and [business 2] and want to manage these recurring workflows from Telegram: [list workflows, e.g. daily sales summary, customer inbox triage, invoice reminders]. Set each one up so I can trigger it by message and it can also run on a schedule at [times]. Before any workflow sends a message to customers, spends money, or deletes anything, have it show me the draft and wait for my OK. Finish by listing each workflow with its trigger and a test run result.",
+  "source": "Reddit"
  }
 ]
